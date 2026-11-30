@@ -9,8 +9,8 @@ order: 2
 
 [CodeHS - Html - Structuring Websites](https://codehs.com/student/4358412/section/748643/assignment/242723149)
 
-> Log in with Google so that your work will be connected to Google Classroom
-If you do not login with Google, I will not be able to grade your work
+> - Log in with Google so that your work will be connected to Google Classroom
+> - If you do not login with Google, I will not be able to grade your work
 
 - [Introduction to HTML](https://codehs.com/lms/assignment/242723150)
 - [Structure of an HTML Page](https://codehs.com/lms/assignment/242723155)
