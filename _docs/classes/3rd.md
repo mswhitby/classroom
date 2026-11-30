@@ -7,7 +7,9 @@ order: 2
 
 # Week of Nov. 30
 
-- [CodeHS - Html - Structuring Websites](https://codehs.com/student/4358412/section/748643/assignment/242723149)
+[CodeHS - Html - Structuring Websites](https://codehs.com/student/4358412/section/748643/assignment/242723149)
+- Log in with Google so that your work will be connected to Google Classroom
+- If you do not login with Google, I will not be able to grade your work
 
 
 # Week of Oct. 26
