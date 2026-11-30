@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "activities": [
+    {
+      "id": "exercism-python-hello-world",
+      "title": "Hello World",
+      "kind": "challenge",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Very Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "def hello():\n    return 'Goodbye, Mars!'\n",
+      "cases": [
+        {
+          "call": "hello()",
+          "expected": "'Hello, World!'"
+        }
+      ],
+      "instructions": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Use Check in the Playground to compare your result with the public example. This pilot does not award grades.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-world]: https://en.wikipedia.org/wiki/%22Hello,_world!%22_program",
+      "introduction": "A Python function can return a value to its caller. Use the `return` keyword for the result; printing it is not the same.",
+      "skills": [
+        "basics"
+      ],
+      "prerequisites": [],
+      "source": {
+        "provider": "Exercism",
+        "id": "hello-world",
+        "uuid": "f458c48a-4a05-4809-9168-8edd55179349",
+        "url": "https://exercism.org/tracks/python/exercises/hello-world",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/hello-world"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-guidos-gorgeous-lasagna",
+      "title": "Guido's Gorgeous Lasagna",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions used in preparing Guido's gorgeous lasagna.\n\nLearn about Guido, the creator of the Python language:\nhttps://en.wikipedia.org/wiki/Guido_van_Rossum\n\nThis is a module docstring, used to describe the functionality\nof a module and its functions and/or classes.\n\"\"\"\n\n\n#TODO (student): define your EXPECTED_BAKE_TIME (required) and PREPARATION_TIME (optional) constants below.\n\n\n#TODO (student): Remove 'pass' and complete the 'bake_time_remaining()' function below.\ndef bake_time_remaining():\n    \"\"\"Calculate the bake time remaining.\n\n    Parameters:\n        elapsed_bake_time (int): The baking time already elapsed.\n\n    Returns:\n        int: The remaining bake time (in minutes) derived from 'EXPECTED_BAKE_TIME'.\n\n    Function that takes the actual minutes the lasagna has been in the oven as\n    an argument and returns how many minutes the lasagna still needs to bake\n    based on the `EXPECTED_BAKE_TIME`.\n    \"\"\"\n\n    pass\n\n\n#TODO (student): Define the 'preparation_time_in_minutes()' function below.\n# To avoid the use of magic numbers (see: https://en.wikipedia.org/wiki/Magic_number_(programming)), you should define a PREPARATION_TIME constant.\n# You can do that on the line below the 'EXPECTED_BAKE_TIME' constant.\n# This will make it easier to do calculations, and make changes to your code.\n\n\n\n#TODO (student): define the 'elapsed_time_in_minutes()' function below.\n\n\n\n# TODO (student): Remember to go back and add docstrings to all your functions\n#  (you can copy and then alter the one from bake_time_remaining.)\n",
+      "cases": [
+        {
+          "call": "bake_time_remaining(30)",
+          "expected": "10"
+        },
+        {
+          "call": "bake_time_remaining(1)",
+          "expected": "39"
+        },
+        {
+          "call": "EXPECTED_BAKE_TIME",
+          "expected": "40"
+        },
+        {
+          "call": "preparation_time_in_minutes(2)",
+          "expected": "4"
+        },
+        {
+          "call": "elapsed_time_in_minutes(3, 20)",
+          "expected": "26"
+        },
+        {
+          "call": "bool(bake_time_remaining.__doc__)",
+          "expected": "True"
+        },
+        {
+          "call": "bool(preparation_time_in_minutes.__doc__)",
+          "expected": "True"
+        },
+        {
+          "call": "bool(elapsed_time_in_minutes.__doc__)",
+          "expected": "True"
+        }
+      ],
+      "instructions": "# Instructions\n\nYou're going to write some code to help you cook a gorgeous lasagna from your favorite cookbook.\n\nYou have five tasks, all related to cooking your recipe.\n\n<br>\n\nWe have started the first function definition for you in the stub file, but you will need to write the remaining function definitions yourself.\nYou will also need to define any constants yourself.\nRead the #TODO comment lines in the stub file carefully.\nOnce you are done with a task, remove the TODO comment.\n\n<br>\n\n## 1. Define expected bake time in minutes as a constant\n\nDefine the `EXPECTED_BAKE_TIME` [constant][constants] that represents how many minutes the lasagna should bake in the oven.\nAccording to your cookbook, the Lasagna should be in the oven for 40 minutes:\n\n```python\n>>> print(EXPECTED_BAKE_TIME)\n40\n```\n\n## 2. Calculate remaining bake time in minutes\n\nComplete the `bake_time_remaining()` function that takes the actual minutes the lasagna has been in the oven as an argument and returns how many minutes the lasagna still needs to bake based on the `EXPECTED_BAKE_TIME` constant.\n\n```python\n>>> bake_time_remaining(30)\n10\n```\n\n\n## 3. Calculate preparation time in minutes\n\nDefine the `preparation_time_in_minutes()` [function][functions] that takes the `number_of_layers` you want to add to the lasagna as an argument and returns how many minutes you would spend making them.\nAssume each layer takes 2 minutes to prepare.\n\n```python\n>>> def preparation_time_in_minutes(number_of_layers):\n        ...\n        ...\n        \n>>> preparation_time_in_minutes(2)\n4\n```\n\n\n## 4. Calculate total elapsed time (prepping + baking) in minutes\n\nDefine the `elapsed_time_in_minutes()` function that takes two parameters as arguments:\n\n- `number_of_layers` (_the number of layers added to the lasagna_)\n- `elapsed_bake_time` (_the number of minutes the lasagna has spent baking in the oven already_).\n\nThis function should return the total minutes you have been in the kitchen cooking — your preparation time layering +\nthe time the lasagna has spent baking in the oven.\n\n\n```python\n>>> def elapsed_time_in_minutes(number_of_layers, elapsed_bake_time):\n        ...\n        ...\n        \n>>> elapsed_time_in_minutes(3, 20)\n26\n```\n\n\n## 5. Update the recipe with notes\n\nGo back through the recipe, adding \"notes\" in the form of [function docstrings][function-docstrings].\n\n```python\ndef elapsed_time_in_minutes(number_of_layers, elapsed_bake_time):\n    \"\"\"Calculate the elapsed cooking time.\n    \n    Parameters:\n        number_of_layers (int): The number of layers in the lasagna.\n        elapsed_bake_time (int): Time the lasagna has been baking in the oven.\n    \n    Returns:\n        int: The total time elapsed (in minutes) preparing and baking.\n\n    This function takes two integers representing the number of lasagna \n    layers and the time already spent baking the lasagna. It calculates \n    the total elapsed minutes spent cooking (preparing + baking).\n    \n    \"\"\"\n```\n\n[constants]: https://stackoverflow.com/a/2682752\n[functions]: https://docs.python.org/3/tutorial/controlflow.html#defining-functions\n[function-docstrings]: https://docs.python.org/3/tutorial/controlflow.html#documentation-strings",
+      "introduction": "# Introduction\n\nPython is a [dynamic and strongly][dynamic typing in python] typed programming language.\nIt employs both [duck typing][duck typing] and [gradual typing][gradual typing] via [type hints][type hints].\n\nWhile Python supports many different programming _styles_, internally **everything in Python is an [object][everythings an object]**.\nThis includes numbers, strings, lists, and even functions.\n\nWe'll dig more into what all of that means as we continue through the track.\n\nThis first exercise introduces 4 major Python language features:\n1.  Name Assignment (_variables and constants_),\n2.  Functions (_the `def` keyword and the `return` keyword_),\n3.  Comments, and\n4.  Docstrings.\n\n<br>\n\n\nIn general, content, tests, and analyzer tooling for the Python track follow the style conventions outlined in [PEP 8](https://www.python.org/dev/peps/pep-0008/) and [PEP 257](https://www.python.org/dev/peps/pep-0257/) for Python code style, with the additional (strong) suggestion that there be no single letter variable names or variables named [\"_\"][uses of _ in Python].\n\nOn the Python track, [variables][variables] are always written in [`snake_case`][snake case], and constants in `SCREAMING_SNAKE_CASE`.\n\n[variables]: https://realpython.com/python-variables/\n[snake case]: https://en.wikipedia.org/wiki/Snake_case\n[uses of _ in Python]: https://medium.com/better-programming/how-to-use-underscore-properly-in-python-37df5e05ba4c\n\n<br>\n\n## Name Assignment (Variables & Constants)\n\nProgrammers can bind [_names_][facts-and-myths-about-python-names] (also called _variables_) to any type of object using the assignment `=` operator: `<name> = <value>`.\nA name can be reassigned (or re-bound) to different values (different object types) over its lifetime.\n\n\n```python\n>>> my_first_variable = 1  #<-- my_first_variable bound to an integer object of value one.\n>>> my_first_variable = 2  #<-- my_first_variable re-assigned to integer value 2.\n\n>>> print(type(my_first_variable))\n<class 'int'>\n\n>>> print(my_first_variable)\n2\n\n>>> my_first_variable = \"Now, I'm a string.\" #<-- You may re-bind a name to a different object type and value.\n>>> print(type(my_first_variable))\n<class 'str'>\n\n>>> my_first_variable = 'You can call me \"str\".' #<-- Strings can be declared using single or double quote marks.\n>>> print(my_first_variable)\nYou can call me \"str\".\n```\n\n\n### Constants\n\nConstants are names meant to be assigned only once in a program.\nThey should be defined at a [module][module] (file) level, and are typically visible to all functions and classes in the program.\nUsing `SCREAMING_SNAKE_CASE` signals that the name should not be re-assigned, or its value mutated.\n\n\n## Functions\n\nThe `def` keyword begins a [function definition][function definition].\nEach function can have zero or more formal [parameters][parameters] in `()` parentheses, followed by a `:` colon.\nStatements for the _body_ of the function begin on the line following `def` and must be _indented in a block_.\n\n\n```python\n# The body of a function is indented by 2 spaces, & prints the sum of the numbers.\ndef add_two_numbers(number_one, number_two):\n  total = number_one + number_two\n  print(total)  \n\n>>> add_two_numbers(3, 4)\n7\n\n\n# Inconsistent indentation in your code blocks will raise an error.\n>>> def add_three_numbers_misformatted(number_one, number_two, number_three):\n...     result = number_one + number_two + number_three   # This was indented by 4 spaces.\n...    print(result)     #this was only indented by 3 spaces\n...\n...\n  File \"<stdin>\", line 3\n    print(result)\n    ^\nIndentationError: unindent does not match any outer indentation level\n```\n\n\nFunctions _explicitly_ return a value or object via the [`return`][return] keyword:\n\n\n```python\n# Function definition on first line, explicit return used on final line.\n>>> def add_two_numbers(number_one, number_two):\n        return number_one + number_two   \n\n\n# Calling the function in the Python shell returns the sum of the numbers.\n>>> add_two_numbers(3, 4)\n7\n\n# Assigning the function call to a variable and printing it \n# will also return the value.\n>>> sum_with_return = add_two_numbers(5, 6)\n>>> print(sum_with_return)\n11\n```\n\n\nFunctions that do not have an _explicit_ expression following a `return` will _implicitly_ return the [`None`][none] object.\nThe details of `None` will be covered in a later exercise.\nFor the purposes of this exercise and explanation, `None` is a placeholder that represents nothing, or null:\n\n\n```python\n\n# This function will return `None`\ndef square_a_number(number):\n    square = number * number\n    return # <-- note that this return is not followed by an expression\n\n# Calling the function in the Python shell appears \n# to not return anything at all.\n>>> square_a_number(2)\n>>>\n\n\n# Using print() with the function call shows that \n# the function is actually returning the **None** object.\n>>> print(square_a_number(2))\nNone\n```\n\nFunctions that omit `return` will also  _implicitly_ return the [`None`][none] object.\nThis means that if you do not use `return` in a function, Python will return the `None` object for you.\n\n```python\n# This function omits a return keyword altogether.\ndef add_two_numbers(number_one, number_two):\n  result = number_one + number_two\n\n>>> add_two_numbers(5, 7)\n>>> print(add_two_numbers(5, 7))\nNone\n\n# Assigning the function call to a variable and printing \n# the variable will also show None.\n>>> sum_without_return = add_two_numbers(5, 6)\n>>> print(sum_without_return)\nNone\n```\n\n\n### Calling Functions\n\nFunctions are [_called_][calls] or invoked using their name followed by `()`.\nDot (`.`) notation is used for calling functions defined inside a class or module.\n\n```python\n>>> def raise_to_power(number, power):\n...     return number ** power\n...\n\n>>> raise_to_power(3,3) # <--Invoking the function with the arguments 3 and 3.\n27\n\n\n# A mismatch between the number of parameters and the number of arguments will raise an error.\n>>> raise_to_power(4,)\n...\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nTypeError: raise_to_power() missing 1 required positional argument: 'power'\n\n\n# Calling methods or functions in classes and modules.\n>>> start_text = \"my silly sentence for examples.\"\n>>> str.upper(start_text)  # <--Calling the upper() method from the built-in str class on start_text.\n'MY SILLY SENTENCE FOR EXAMPLES.'\n\n\n# Importing the math module\n>>> import math\n\n>>> math.pow(2,4)  # <--Calling the pow() function from the math module.\n16.0\n```\n\n\n## Comments\n\n[Comments][comments] in Python start with a `#` that is not part of a string, and end at line termination.\nUnlike many other programming languages, Python **does not support** multi-line comment marks.\nEach line of a comment block must start with the `#` character.\n\n\n## Docstrings\n\nThe first statement of a function body can optionally be a [_docstring_][docstring], which concisely summarizes the function or object's purpose.\nDocstrings are declared using triple double quotes (\"\"\") indented at the same level as the code block:\n\n\n```python\n\n# An example from PEP257 of a multi-line docstring\n# reformatted to use Google style non-type hinted docstrings.\n# Some additional details can be found in the Sphinx documentation:\n# https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html#getting-started\n\ndef complex(real=0.0, imag=0.0):\n    \"\"\"Form a complex number.\n\n    Keyword Arguments:\n        real (float): The real part of the number (default 0.0)\n        imag (float): The imaginary part of the number (default 0.0)\n        \n    \"\"\"\n\n    if imag == 0.0 and real == 0.0:\n        return complex_zero\n\n```\n\n\nDocstrings are read by automated documentation tools such as [Sphinx][sphinx] and are returned by calling the special attribute `.__doc__` on the function, method, or class name.\nGeneral docstring conventions are laid out in [PEP257][pep257], but exact formats will vary by project and team.\nExercism concept exercises try to follow the Google style for un-type hinted code.\n\nDocstrings can also function as [lightweight unit tests][doctests], which will be covered in a later exercise.\n\n\n```python\n# An example on a user-defined function using a Google style docstring. \n>>> def raise_to_power(number, power):\n    \"\"\"Raise a number to an arbitrary power.\n\n    Parameters:\n        number (int): The base number.\n        power (int): The power to raise the base number to.\n    \n    Returns:\n        int: The number raised to the specified power.\n    \n    Takes a number and raises it to the specified power, returning the result.\n\n    \"\"\"\n\n    return number ** power\n...\n\n# Calling the .__doc__ attribute of the function and printing the result.\n>>> print(raise_to_power.__doc__)\nRaise a number to an arbitrary power.\n\nParameters:\n    number (int): The base number.\n    power (int): The power to raise the base number to.\n\nReturns:\n    int: The number raised to the specified power.\n\nTakes a number and raises it to the specified power, returning the result.\n```\n\n\n[calls]: https://docs.python.org/3/reference/expressions.html#calls\n[comments]: https://realpython.com/python-comments-guide/#python-commenting-basics\n[docstring]: https://docs.python.org/3/tutorial/controlflow.html#tut-docstrings\n[doctests]: https://docs.python.org/3/library/doctest.html\n[duck typing]: https://en.wikipedia.org/wiki/Duck_typing\n[dynamic typing in python]: https://stackoverflow.com/questions/11328920/is-python-strongly-typed\n[everythings an object]: https://docs.python.org/3/reference/datamodel.html\n[facts-and-myths-about-python-names]: https://nedbatchelder.com/text/names.html\n[function definition]: https://docs.python.org/3/tutorial/controlflow.html#defining-functions\n[gradual typing]: https://en.wikipedia.org/wiki/Gradual_typing\n[module]: https://docs.python.org/3/tutorial/modules.html\n[none]: https://docs.python.org/3/library/constants.html\n[parameters]: https://docs.python.org/3/glossary.html#term-parameter\n[pep257]: https://www.python.org/dev/peps/pep-0257/\n[return]: https://docs.python.org/3/reference/simple_stmts.html#return\n[sphinx]: https://www.sphinx-doc.org/en/master/usage/index.html\n[type hints]: https://docs.python.org/3/library/typing.html",
+      "skills": [
+        "basics"
+      ],
+      "prerequisites": [],
+      "source": {
+        "provider": "Exercism",
+        "id": "guidos-gorgeous-lasagna",
+        "uuid": "dfd7dc01-3544-4f61-a063-af8530d6e601",
+        "url": "https://exercism.org/tracks/python/exercises/guidos-gorgeous-lasagna",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/guidos-gorgeous-lasagna"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-currency-exchange",
+      "title": "Currency Exchange",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions for calculating steps in exchanging currency.\n\nPython numbers documentation: https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex\n\nOverview of exchanging currency when travelling: https://www.compareremit.com/money-transfer-tips/guide-to-exchanging-currency-for-overseas-travel/\n\"\"\"\n\n\n\ndef exchange_money(budget, exchange_rate):\n    \"\"\"Calculate estimated value after exchange.\n\n    Parameters:\n        budget (float): The amount of money you are planning to exchange.\n        exchange_rate (float): The unit value of the foreign currency.\n\n    Returns:\n        float: The exchanged value of the foreign currency you can receive.\n\n    Examples:\n        >>> exchange_money(127.5, 1.2)\n        106.25\n\n        >>> exchange_money(200, 1.10)\n        181.82\n\n    This function calculates and returns the (estimated) value of the exchanged currency.\n\n    \"\"\"\n\n    pass\n\n\ndef get_change(budget, exchanging_value):\n    \"\"\"Calculate currency left after an exchange.\n\n    Parameters:\n        budget (float): The amount of money you own.\n        exchanging_value (float): The amount of your money you want to exchange now.\n\n    Returns:\n        float: The amount left of your starting currency after the exchange\n\n    Examples:\n        >>> get_change(127.5, 120.0)\n        7.5\n\n        >>> get_change(300.75, 150.25)\n        150.50\n\n    This function calculates and returns the amount of money left over from the budget\n    after an exchange.\n\n    \"\"\"\n\n    pass\n\n\ndef get_value_of_bills(denomination, number_of_bills):\n    \"\"\"Calculate the total value of currency at current denomination.\n\n    Parameters:\n        denomination (int): The value of a single unit (bill).\n        number_of_bills (int): The total number of units (bills).\n\n    Returns:\n        int: Calculated value of the units (bills).\n\n    Examples:\n        >>> get_value_of_bills(5, 128)\n        640\n\n        >>> get_value_of_bills(15.13, 16)\n        242\n\n    This function calculates and returns the total value of the bills (excluding fractional amounts).\n\n    \"\"\"\n\n    pass\n\n\ndef get_number_of_bills(amount, denomination):\n    \"\"\"Calculate the number of currency units (bills) within the amount.\n\n    Parameters:\n        amount (float): The total starting value.\n        denomination (int): The value of a single unit (bill).\n\n    Returns:\n        int: The number of units (bills) that can be obtained from the amount.\n\n    Examples:\n        >>> get_number_of_bills(127.5, 5)\n        25\n\n        >>> get_number_of_bills(35.16, 10)\n        3\n\n    This function calculates and returns the number pf currency units (bills) that can\n    be obtained from the given amount. Whole bills only - no fractional amounts.\n\n    \"\"\"\n\n    pass\n\n\ndef get_leftover_of_bills(amount, denomination):\n    \"\"\"Calculate leftover amount after exchanging into bills.\n\n    Parameters:\n        amount (float): The total starting value.\n        denomination (int): The value of a single unit (bill).\n\n    Returns:\n        float: The amount that is \"leftover\", given the current denomination.\n\n    Examples:\n        >>> get_leftover_of_bills(127.5, 20)\n        7.5\n\n        >>> get_leftover_of_bills(153.2, 10)\n        3.20\n\n    This function calculates and returns the leftover amount that cannot be\n    returned from starting amount, due to the currency denomination.\n\n    \"\"\"\n\n    pass\n\n\ndef exchangeable_value(budget, exchange_rate, spread, denomination):\n    \"\"\"Calculate the maximum value of the new currency.\n\n    Parameters:\n        budget (float): The amount of your money you are planning to exchange.\n        exchange_rate (float): The unit value of the foreign currency.\n        spread (int): The percentage that is taken as an exchange fee.\n        denomination (int) The value of a single unit (bill).\n\n    Returns:\n        int: The maximum value you can get in the new currency.\n\n    Examples:\n        >>> exchangeable_value(127.25, 1.20, 10, 20)\n        80\n\n        >>> exchangeable_value(127.25, 1.20, 10, 5)\n        95\n\n    Note:\n        The currency denomination is a whole number and cannot be sub-divided.\n\n    This function calculates and returns the maximum value of the new currency after\n    determining the exchange rate plus the spread.\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "exchange_money(127.5, 1.2)",
+          "expected": "106.25"
+        },
+        {
+          "call": "get_change(127.5, 120)",
+          "expected": "7.5"
+        },
+        {
+          "call": "get_value_of_bills(5, 128)",
+          "expected": "640"
+        },
+        {
+          "call": "get_number_of_bills(127.5, 5)",
+          "expected": "25"
+        },
+        {
+          "call": "get_leftover_of_bills(127.5, 20)",
+          "expected": "7.5"
+        },
+        {
+          "call": "exchangeable_value(127.25, 1.20, 10, 20)",
+          "expected": "80"
+        },
+        {
+          "call": "exchangeable_value(127.25, 1.20, 10, 5)",
+          "expected": "95"
+        }
+      ],
+      "instructions": "# Instructions\n\nYour friend Chandler plans to visit exotic countries all around the world. Sadly, Chandler's math skills aren't good. He's pretty worried about being scammed by currency exchanges during his trip - and he wants you to make a currency calculator for him. Here are his specifications for the app:\n\n## 1. Estimate value after exchange\n\nCreate the `exchange_money()` function, taking 2 parameters:\n\n1. `budget` : The amount of money you are planning to exchange.\n2. `exchange_rate` : The amount of domestic currency equal to one unit of foreign currency.\n\nThis function should return the value of the exchanged currency.\n\n**Note:** If your currency is USD and you want to exchange USD for EUR with an exchange rate of `1.20`, then `1.20 USD == 1 EUR`.\n\n```python\n>>> exchange_money(127.5, 1.2)\n106.25\n```\n\n## 2. Calculate currency left after an exchange\n\nCreate the `get_change()` function, taking 2 parameters:\n\n1. `budget` : Amount of money before exchange.\n2. `exchanging_value` : Amount of money that is *taken* from the budget to be exchanged.\n\nThis function should return the amount of money that *is left* from the budget.\n\n```python\n>>> get_change(127.5, 120)\n7.5\n```\n\n## 3. Calculate value of bills\n\nCreate the `get_value_of_bills()` function, taking 2 parameters:\n\n1. `denomination` : The value of a single bill.\n2. `number_of_bills` : The total number of bills.\n\nThis exchanging booth only deals in cash of certain increments.\nThe total you receive must be divisible by the value of one \"bill\" or unit, which can leave behind a fraction or remainder.\nYour function should return only the total value of the bills (_excluding fractional amounts_) the booth would give back.\nUnfortunately, the booth gets to keep the remainder/change as an added bonus.\n\n```python\n>>> get_value_of_bills(5, 128)\n640\n```\n\n## 4. Calculate number of bills\n\nCreate the `get_number_of_bills()` function, taking `amount` and `denomination`.\n\nThis function should return the _number of currency bills_ that you can receive within the given _amount_.\nIn other words:  How many _whole bills_ of currency fit into the starting amount?\nRemember -- you can only receive _whole bills_, not fractions of bills, so remember to divide accordingly.\nEffectively, you are rounding _down_ to the nearest whole bill/denomination.\n\n```python\n>>> get_number_of_bills(127.5, 5)\n25\n```\n\n## 5. Calculate leftover after exchanging into bills\n\nCreate the `get_leftover_of_bills()` function, taking `amount` and `denomination`.\n\nThis function should return the _leftover amount_ that cannot be returned from your starting _amount_ given the denomination of bills.\nIt is very important to know exactly how much the booth gets to keep.\n\n```python\n>>> get_leftover_of_bills(127.5, 20)\n7.5\n```\n\n## 6. Calculate value after exchange\n\nCreate the `exchangeable_value()` function, taking `budget`, `exchange_rate`, `spread`, and `denomination`.\n\nParameter `spread` is the *percentage taken* as an exchange fee, written as an integer.\nIt needs to be converted to decimal by dividing it by 100.\nIf `1.00 EUR == 1.20 USD` and the *spread* is `10`, the actual exchange rate will be: `1.00 EUR == 1.32 USD` because 10% of 1.20 is 0.12, and this additional fee is added to the exchange.\n\nThis function should return the maximum value of the new currency after calculating the *exchange rate* plus the *spread*.\nRemember that the currency *denomination* is a whole number, and cannot be sub-divided.\n\n**Note:** Returned value should be `int` type.\n\n```python\n>>> exchangeable_value(127.25, 1.20, 10, 20)\n80\n>>> exchangeable_value(127.25, 1.20, 10, 5)\n95\n```",
+      "introduction": "# Introduction\n\n## Numbers\n\nThere are three different kinds of built-in numbers in Python : `ints`, `floats`, and `complex`. However, in this exercise you'll be dealing only with `ints` and `floats`.\n\n### ints\n\n`ints` are whole numbers. e.g. `1234`, `-10`, `20201278`.\n\nIntegers in Python have [arbitrary precision][arbitrary-precision] -- the number of digits is limited only by the available memory of the host system.\n\n### floats\n\n`floats` are numbers containing a decimal point. e.g. `0.0`,`3.14`,`-9.01`.\n\nFloating point numbers are usually implemented in Python using a `double` in C (_15 decimal places of precision_), but will vary in representation based on the host system and other implementation details. This can create some surprises when working with floats, but is \"good enough\" for most situations.\n\nYou can see more details and discussions in the following resources:\n\n- [Python numeric type documentation][numeric-type-docs]\n- [The Python Tutorial][floating point math]\n- [Documentation for `int()` built in][`int()` built in]\n- [Documentation for `float()` built in][`float()` built in]\n- [0.30000000000000004.com][0.30000000000000004.com]\n\n## Arithmetic\n\nPython fully supports arithmetic between `ints` and `floats`. It will convert narrower numbers to match their less narrow counterparts when used with the binary arithmetic operators (`+`, `-`, `*`, `/`, `//`, and `%`).\n\nPython considers `ints` narrower than `floats`. So, using a float in an expression ensures the result will be a float too. However, when doing division, the result will always be a float, even if only integers are used.\n\n```python\n# The int is widened to a float here, and a float type is returned.\n>>> 3 + 4.0\n7.0\n>>> 3 * 4.0\n12.0\n>>> 3 - 2.0\n1.0\n# Division always returns a float.\n>>> 6 / 2\n3.0\n>>> 7 / 4\n1.75\n# Calculating remainders.\n>>> 7 % 4\n3\n>>> 2 % 4\n2\n>>> 12.75 % 3\n0.75\n```\n\nIf an int result is needed, you can use `//` to truncate the result.\n\n```python\n>>> 6 // 2\n3\n>>> 7 // 4\n1\n```\n\nTo convert a float to an integer, you can use `int()`. To convert an integer to a float, you can use `float()`.\n\n```python\n>>> int(6 / 2)\n3\n>>> float(1 + 2)\n3.0\n```\n\n[0.30000000000000004.com]: https://0.30000000000000004.com/\n[`float()` built in]: https://docs.python.org/3/library/functions.html#float\n[`int()` built in]: https://docs.python.org/3/library/functions.html#int\n[arbitrary-precision]: https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic#:~:text=In%20computer%20science%2C%20arbitrary%2Dprecision,memory%20of%20the%20host%20system.\n[floating point math]: https://docs.python.org/3.9/tutorial/floatingpoint.html\n[numeric-type-docs]: https://docs.python.org/3/library/stdtypes.html#typesnumeric",
+      "skills": [
+        "numbers"
+      ],
+      "prerequisites": [
+        "basics"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "currency-exchange",
+        "uuid": "1335ca33-3af0-4720-bcf2-bfa68ffc6862",
+        "url": "https://exercism.org/tracks/python/exercises/currency-exchange",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/currency-exchange"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-ghost-gobble-arcade-game",
+      "title": "Ghost Gobble Arcade Game",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions for implementing the rules of the classic arcade game Pac-Man.\"\"\"\n\n\ndef eat_ghost(power_pellet_active, touching_ghost):\n    \"\"\"Verify that Pac-Man can eat a ghost if he is empowered by a power pellet.\n\n    Parameters:\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Can a ghost be eaten?\n\n    \"\"\"\n\n    pass\n\n\ndef score(touching_power_pellet, touching_dot):\n    \"\"\"Verify that Pac-Man has scored when a power pellet or dot has been eaten.\n\n    Parameters:\n        touching_power_pellet (bool): Is the player touching a power pellet?\n        touching_dot (bool): Is the player touching a dot?\n\n    Returns:\n        bool: Has the player scored or not?\n\n    \"\"\"\n\n    pass\n\n\ndef lose(power_pellet_active, touching_ghost):\n    \"\"\"Trigger the game loop to end (GAME OVER) when Pac-Man touches a ghost without his power pellet.\n\n    Parameters:\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Has the player lost the game?\n    \"\"\"\n\n    pass\n\n\ndef win(has_eaten_all_dots, power_pellet_active, touching_ghost):\n    \"\"\"Trigger the victory event when all dots have been eaten.\n\n    Parameters:\n        has_eaten_all_dots (bool): Has the player \"eaten\" all the dots?\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Has the player won the game?\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "eat_ghost(False, True)",
+          "expected": "False"
+        },
+        {
+          "call": "eat_ghost(True, True)",
+          "expected": "True"
+        },
+        {
+          "call": "score(False, True)",
+          "expected": "True"
+        },
+        {
+          "call": "score(False, False)",
+          "expected": "False"
+        },
+        {
+          "call": "lose(False, True)",
+          "expected": "True"
+        },
+        {
+          "call": "lose(True, True)",
+          "expected": "False"
+        },
+        {
+          "call": "win(False, True, False)",
+          "expected": "False"
+        },
+        {
+          "call": "win(True, False, False)",
+          "expected": "True"
+        }
+      ],
+      "instructions": "# Instructions\n\nIn this exercise, you need to implement some rules from [Pac-Man][Pac-Man], the classic 1980s-era arcade-game.\n\nYou have four rules to implement, all related to the game states.\n\n> _Do not worry about how the arguments are derived, just focus on combining the arguments to return the intended result._\n\n## 1. Define if Pac-Man eats a ghost\n\nDefine the `eat_ghost()` function that takes two parameters (_if Pac-Man has a power pellet active_ and _if Pac-Man is touching a ghost_) and returns a Boolean value if Pac-Man is able to eat a ghost.\n The function should return `True` only if Pac-Man has a power pellet active and is touching a ghost.\n\n```python\n>>> eat_ghost(False, True)\n...\nFalse\n```\n\n## 2. Define if Pac-Man scores\n\nDefine the `score()` function that takes two parameters (_if Pac-Man is touching a power pellet_ and _if Pac-Man is touching a dot_) and returns a Boolean value if Pac-Man scored.\n The function should return `True` if Pac-Man is touching a power pellet or a dot.\n\n```python\n>>> score(True, True)\n...\nTrue\n```\n\n## 3. Define if Pac-Man loses\n\nDefine the `lose()` function that takes two parameters (_if Pac-Man has a power pellet active_ and _if Pac-Man is touching a ghost_) and returns a Boolean value if Pac-Man loses.\n The function should return `True` if Pac-Man is touching a ghost and does not have a power pellet active.\n\n```python\n>>> lose(False, True)\n...\nTrue\n```\n\n## 4. Define if Pac-Man wins\n\nDefine the `win()` function that takes three parameters (_if Pac-Man has eaten all of the dots_, _if Pac-Man has a power pellet active_, and _if Pac-Man is touching a ghost_) and returns a Boolean value if Pac-Man wins.\n The function should return `True` if Pac-Man has eaten all of the dots and has not lost based on the rules defined in part 3.\n\n```python\n>>> win(False, True, False)\n...\nFalse\n```\n\n[Pac-Man]: https://en.wikipedia.org/wiki/Pac-Man",
+      "introduction": "# Introduction\n\nPython represents true and false values with the [`bool`][bools] type, which is a subclass of `int`.\n There are only two values in this type: `True` and `False`.\n  These values can be bound to a variable:\n\n```python\n>>> true_variable = True\n>>> false_variable = False\n```\n\nWe can evaluate Boolean expressions using the `and`, `or`, and `not` operators:\n\n```python\n>>> true_variable = True and True\n>>> false_variable = True and False\n\n>>> true_variable = False or True\n>>> false_variable = False or False\n\n>>> true_variable = not False\n>>> false_variable = not True\n```\n\n[bools]: https://docs.python.org/3/library/stdtypes.html#typebool",
+      "skills": [
+        "bools"
+      ],
+      "prerequisites": [
+        "basics"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "ghost-gobble-arcade-game",
+        "uuid": "c050470d-ef22-4187-aaac-239e07955a4d",
+        "url": "https://exercism.org/tracks/python/exercises/ghost-gobble-arcade-game",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/ghost-gobble-arcade-game"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-meltdown-mitigation",
+      "title": "Meltdown Mitigation",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions to prevent a nuclear meltdown.\"\"\"\n\n\ndef is_criticality_balanced(temperature, neutrons_emitted):\n    \"\"\"Verify criticality is balanced.\n\n    Parameters:\n        temperature (int or float): The temperature value in kelvin.\n        neutrons_emitted (int or float): The number of neutrons emitted per second.\n\n    Returns:\n        bool: Is criticality balanced?\n\n    Note:\n        A reactor is said to be balanced in criticality if it satisfies the following conditions:\n            - The temperature is less than 800 K.\n            - The number of neutrons emitted per second is greater than 500.\n            - The product of temperature and neutrons emitted per second is less than 500000.\n\n    \"\"\"\n\n    pass\n\n\ndef reactor_efficiency(voltage, current, theoretical_max_power):\n    \"\"\"Assess reactor efficiency zone.\n\n    Parameters:\n        voltage (int or float): Voltage value.\n        current (int or float): Current value.\n        theoretical_max_power (int or float): The power level that corresponds to a 100% efficiency.\n\n    Returns:\n        str: One of ('green', 'orange', 'red', or 'black').\n\n    Note:\n        Efficiency can be grouped into 4 bands:\n            1. green -> efficiency of 80% or more,\n            2. orange -> efficiency of less than 80% but at least 60%,\n            3. red -> efficiency below 60%, but still 30% or more,\n            4. black ->  less than 30% efficient.\n\n        The percentage value is calculated as\n        (generated power/ theoretical max power)*100\n        where generated power = voltage * current\n    \"\"\"\n\n    pass\n\n\ndef fail_safe(temperature, neutrons_produced_per_second, threshold):\n    \"\"\"Assess and return status code for the reactor.\n\n    Parameters:\n        temperature (int or float): The value of the temperature in kelvin.\n        neutrons_produced_per_second (int or float): The neutron flux.\n        threshold (int or float): The threshold for the category.\n\n    Returns:\n        str: One of ('LOW', 'NORMAL', 'DANGER').\n\n    Note:\n        1. 'LOW' -> `temperature * neutrons per second` < 90% of `threshold`\n        2. 'NORMAL' -> `temperature * neutrons per second` +/- 10% of `threshold`\n        3. 'DANGER' -> `temperature * neutrons per second` is not in the above-stated ranges\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "is_criticality_balanced(750, 600)",
+          "expected": "True"
+        },
+        {
+          "call": "is_criticality_balanced(800, 500)",
+          "expected": "False"
+        },
+        {
+          "call": "reactor_efficiency(200, 50, 15000)",
+          "expected": "'orange'"
+        },
+        {
+          "call": "reactor_efficiency(10, 800, 10000)",
+          "expected": "'green'"
+        },
+        {
+          "call": "reactor_efficiency(10, 299, 10000)",
+          "expected": "'black'"
+        },
+        {
+          "call": "fail_safe(1000, 30, 5000)",
+          "expected": "'DANGER'"
+        },
+        {
+          "call": "fail_safe(100, 10, 5000)",
+          "expected": "'LOW'"
+        },
+        {
+          "call": "fail_safe(500, 10, 5000)",
+          "expected": "'NORMAL'"
+        }
+      ],
+      "instructions": "# Instructions\n\nIn this exercise, we'll develop a simple control system for a nuclear reactor.\n\nFor a reactor to produce the power it must be in a state of _criticality_.\nIf the reactor is in a state less than criticality, it can become damaged.\nIf the reactor state goes beyond criticality, it can overload and result in a meltdown.\nWe want to mitigate the chances of meltdown and correctly manage reactor state.\n\nThe following three tasks are all related to writing code for maintaining ideal reactor state.\n\n## 1. Check for criticality\n\nThe first thing a control system has to do is check if the reactor is _balanced in criticality_.\nA reactor is said to be balanced in criticality if it satisfies the following conditions:\n\n- The temperature is less than 800 K.\n- The number of neutrons emitted per second is greater than 500.\n- The product of temperature and neutrons emitted per second is less than 500000.\n\nImplement the function `is_criticality_balanced()` that takes `temperature` measured in kelvin and `neutrons_emitted` as parameters, and returns `True` if the criticality conditions are met, `False` if not.\n\n```python\n>>> is_criticality_balanced(750, 600)\nTrue\n```\n\n## 2. Determine the Power output range\n\nOnce the reactor has started producing power its efficiency needs to be determined.\nEfficiency can be grouped into 4 bands:\n\n1. `green` -> efficiency of 80% or more,\n2. `orange` -> efficiency of less than 80% but at least 60%,\n3. `red` -> efficiency below 60%, but still 30% or more,\n4. `black` ->  less than 30% efficient.\n\nThe percentage value can be calculated as `(generated_power/theoretical_max_power)*100`\nwhere `generated_power` = `voltage` * `current`.\nNote that the percentage value is usually not an integer number, so make sure to consider the\nproper use of the `<` and `<=` comparisons.\n\nImplement the function `reactor_efficiency(<voltage>, <current>, <theoretical_max_power>)`, with three parameters: `voltage`,\n`current`, and `theoretical_max_power`.\nThis function should return the efficiency band of the reactor : 'green', 'orange', 'red', or 'black'.\n\n```python\n>>> reactor_efficiency(200,50,15000)\n'orange'\n```\n\n## 3. Fail Safe Mechanism\n\nYour final task involves creating a fail-safe mechanism to avoid overload and meltdown.\nThis mechanism will determine if the reactor is below, at, or above the ideal criticality threshold.\nCriticality can then be increased, decreased, or stopped by inserting (or removing) control rods into the reactor.\n\nImplement the function called `fail_safe()`, which takes 3 parameters: `temperature` measured in kelvin,\n`neutrons_produced_per_second`, and `threshold`, and outputs a status code for the reactor.\n\n- If `temperature * neutrons_produced_per_second` < 90% of `threshold`, output a status code of 'LOW'\n  indicating that control rods must be removed to produce power.\n\n- If the value `temperature * neutrons_produced_per_second` is within 10% of the `threshold` (so either 0-10% less than the threshold, at the threshold, or 0-10% greater than the threshold), the reactor is in _criticality_ and the status code of 'NORMAL' should be output, indicating that the reactor is in optimum condition and control rods are in an ideal position.\n\n- If `temperature * neutrons_produced_per_second` is not in the above-stated ranges, the reactor is\n  going into meltdown and a status code of 'DANGER' must be passed to immediately shut down the reactor.\n\n```python\n>>> fail_safe(temperature=1000, neutrons_produced_per_second=30, threshold=5000)\n'DANGER'\n```",
+      "introduction": "# Conditionals\n\nIn Python, [`if`][if statement], `elif` (_a contraction of 'else and if'_) and `else` statements are used to [control the flow][control flow tools] of execution and make decisions in a program.\nUnlike many other programming languages, Python versions 3.9 and below do not offer a formal case-switch statement, instead using multiple `elif` statements to serve a similar purpose.\n\nPython 3.10 introduces a variant case-switch statement called `structural pattern matching`, which will be covered separately in another concept.\n\nConditional statements use expressions that must resolve to `True` or `False` -- either by returning a `bool` type directly, or by evaluating as [\"truthy\" or \"falsy\"][truth value testing].\n\n```python\nx = 10\ny = 5\n\n# The comparison '>' returns the bool 'True',\n# so the statement is printed.\nif x > y:\n    print(\"x is greater than y\")\n...\n>>> x is greater than y\n```\n\nWhen paired with `if`, an optional `else` code block will execute when the original `if` condition evaluates to `False`:\n\n```python\nx = 5\ny = 10\n\n# The comparison '>' here returns the bool 'False',\n# so the 'else' block is executed instead of the 'if' block.\nif x > y:\n    print(\"x is greater than y\")\nelse:\n    print(\"y is greater than x\")\n...\n>>> y is greater than x\n```\n\n`elif` allows for multiple evaluations/branches.\n\n```python\nx = 5\ny = 10\nz = 20\n\n# The 'elif' statement allows for the checking of more conditions.\nif x > y:\n    print(\"x is greater than y and z\")\nelif y > z:\n    print(\"y is greater than x and z\")\nelse:\n    print(\"z is greater than x and y\")\n...\n>>> z is greater than x and y\n```\n\n[Boolean operations][boolean operations] and [comparisons][comparisons] can be combined with conditionals for more complex testing:\n\n```python\n>>> def classic_fizzbuzz(number):\n        if number % 3 == 0 and number % 5 == 0:\n            say = 'FizzBuzz!'\n        elif number % 5 == 0:\n            say = 'Buzz!'\n        elif number % 3 == 0:\n            say = 'Fizz!'\n        else:\n            say = str(number)\n        \n        return say\n\n>>> classic_fizzbuzz(15)\n'FizzBuzz!'\n\n>>> classic_fizzbuzz(13)\n'13'\n```\n\n[boolean operations]: https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not\n[comparisons]: https://docs.python.org/3/library/stdtypes.html#comparisons\n[control flow tools]: https://docs.python.org/3/tutorial/controlflow.html#more-control-flow-tools\n[if statement]: https://docs.python.org/3/reference/compound_stmts.html#the-if-statement\n[truth value testing]: https://docs.python.org/3/library/stdtypes.html#truth-value-testing",
+      "skills": [
+        "conditionals"
+      ],
+      "prerequisites": [
+        "basics",
+        "bools"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "meltdown-mitigation",
+        "uuid": "50c88b36-e2e2-46e5-b6c4-bb7e714c375a",
+        "url": "https://exercism.org/tracks/python/exercises/meltdown-mitigation",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/meltdown-mitigation"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-black-jack",
+      "title": "Black Jack",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions to help play and score a game of blackjack.\n\nHow to play blackjack:    https://bicyclecards.com/how-to-play/blackjack/\n\"Standard\" playing cards: https://en.wikipedia.org/wiki/Standard_52-card_deck\n\"\"\"\n\n\ndef value_of_card(card):\n    \"\"\"Determine the scoring value of a card.\n\n    Parameters:\n        card (str): The given card.\n\n    Returns:\n        int: The value of a given card.  See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 1\n        3.  '2' - '10' = numerical value.\n    \"\"\"\n\n    pass\n\n\ndef higher_card(card_one, card_two):\n    \"\"\"Determine which card has a higher value in the hand.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 1\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        str or tuple: The resulting tuple contains both cards if they are of equal value.\n    \"\"\"\n\n    pass\n\n\ndef value_of_ace(card_one, card_two):\n    \"\"\"Calculate the most advantageous value for an upcoming ace card.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 11 (if already in hand)\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        int: Either 1 or 11, which is the value of the upcoming ace card.\n    \"\"\"\n\n    pass\n\n\ndef is_blackjack(card_one, card_two):\n    \"\"\"Determine if the hand is a 'natural' or 'blackjack'.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 11 (if already in hand)\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        bool: Is the hand is a blackjack (two cards worth 21).\n    \"\"\"\n\n    pass\n\n\ndef can_split_pairs(card_one, card_two):\n    \"\"\"Determine if a player can split their hand into two hands.\n\n    Parameters:\n        card_one (str): First card in the hand.\n        card_two (str): Second card in the hand.\n\n   Returns:\n        bool: Can the hand be split into two pairs? (i.e. cards are of the same value).\n    \"\"\"\n\n    pass\n\n\ndef can_double_down(card_one, card_two):\n    \"\"\"Determine if a blackjack player can place a double down bet.\n\n    Parameters:\n        card_one (str): First card in the hand.\n        card_two (str): Second card in the hand.\n\n    Returns:\n        bool: Can the hand can be doubled down? (i.e. totals 9, 10 or 11 points).\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "value_of_card('K')",
+          "expected": "10"
+        },
+        {
+          "call": "value_of_card('A')",
+          "expected": "1"
+        },
+        {
+          "call": "higher_card('K', '10')",
+          "expected": "('K', '10')"
+        },
+        {
+          "call": "higher_card('4', '6')",
+          "expected": "'6'"
+        },
+        {
+          "call": "value_of_ace('7', '3')",
+          "expected": "11"
+        },
+        {
+          "call": "value_of_ace('6', 'K')",
+          "expected": "1"
+        },
+        {
+          "call": "is_blackjack('A', 'K')",
+          "expected": "True"
+        },
+        {
+          "call": "is_blackjack('10', '9')",
+          "expected": "False"
+        },
+        {
+          "call": "can_split_pairs('Q', 'K')",
+          "expected": "True"
+        },
+        {
+          "call": "can_split_pairs('10', 'A')",
+          "expected": "False"
+        },
+        {
+          "call": "can_double_down('A', '9')",
+          "expected": "True"
+        },
+        {
+          "call": "can_double_down('10', '2')",
+          "expected": "False"
+        }
+      ],
+      "instructions": "# Instructions\n\nIn this exercise you are going to implement some rules of [Blackjack][blackjack],\nsuch as the way the game is played and scored.\n\n**Note** : In this exercise, _`A`_ means ace, _`J`_ means jack, _`Q`_ means queen, and _`K`_ means king.\nJokers are discarded.\nA [standard French-suited 52-card deck][standard_deck] is assumed, but in most versions, several decks are shuffled together for play.\n\n## 1. Calculate the value of a card\n\nIn Blackjack, it is up to each individual player if an ace is worth 1 or 11 points (_more on that later_).\nFace cards (`J`, `Q`, `K`) are scored at 10 points and any other card is worth its \"pip\" (_numerical_) value.\n\nDefine the `value_of_card(<card>)` function with parameter `card`.\nThe function should return the _numerical value_ of the passed-in card string.\nSince an ace can take on multiple values (1 **or** 11), this function should fix the value of an ace card at 1 for the time being.\nLater on, you will implement a function to determine the value of an ace card, given an existing hand.\n\n```python\n>>> value_of_card('K')\n10\n\n>>> value_of_card('4')\n4\n\n>>> value_of_card('A')\n1\n```\n\n## 2. Determine which card has a higher value\n\nDefine the `higher_card(<card_one>, <card_two>)` function having parameters `card_one` and `card_two`.\nFor scoring purposes, the value of `J`, `Q` or `K` is 10.\nThe function should return which card has the higher value for scoring.\nIf both cards have an equal value, return both.\nReturning both cards can be done by using a comma in the `return` statement:\n\n```python\n# Using a comma in a return creates a Tuple.  Tuples will be covered in a later exercise.\n>>> def returning_two_values(value_one, value_two):\n        return value_one, value_two\n\n>>> returning_two_values('K', '3')\n('K', '3')\n```\n\nAn ace can take on multiple values, so we will fix `A` cards to a value of 1 for this task.\n\n```python\n>>> higher_card('K', '10')\n('K', '10')\n\n>>> higher_card('4', '6')\n'6'\n\n>>> higher_card('K', 'A')\n'K'\n```\n\n## 3. Calculate the value of an ace\n\nAs mentioned before, an ace can be worth _either_ 1 **or** 11 points.\nPlayers try to get as close as possible to a score of 21, without going _over_ 21 (_going \"bust\"_).\n\nDefine the `value_of_ace(<card_one>, <card_two>)` function with parameters `card_one` and `card_two`, which are a pair of cards already in the hand _before_ getting an ace card.\nYour function will have to decide if the upcoming ace will get a value of 1 or a value of 11, and return that value.\nRemember: the value of the hand with the ace needs to be as high as possible _without_ going over 21.\n\n**Hint**: if we already have an ace in hand, then the value for the upcoming ace would be 1.\n\n```python\n>>> value_of_ace('6', 'K')\n1\n\n>>> value_of_ace('7', '3')\n11\n```\n\n## 4. Determine a \"Natural\" or \"Blackjack\" Hand\n\nIf a player is dealt an ace (`A`) and a ten-card (10, `K`, `Q`, or `J`) as their first two cards, then the player has a score of 21.\nThis is known as a **blackjack** hand.\n\n\nDefine the `is_blackjack(<card_one>, <card_two>)` function with parameters `card_one` and `card_two`, which are a pair of cards.\nDetermine if the two-card hand is a **blackjack**, and return the boolean `True` if it is, `False` otherwise.\n\n**Note** : The score _calculation_ can be done in many ways.\nBut if possible, we'd like you to check if there is an ace and a ten-card **_in_** the hand (_or at a certain position_), as opposed to _summing_ the hand values.\n\n```python\n>>> is_blackjack('A', 'K')\nTrue\n\n>>> is_blackjack('10', '9')\nFalse\n```\n\n## 5. Splitting pairs\n\nIf the first two cards in a hand are of the same value (_for example, two sixes or a `Q` and `K`_), a player may choose to treat them as two separate hands.\nThis is known as \"splitting pairs\".\n\nDefine the `can_split_pairs(<card_one>, <card_two>)` function with parameters `card_one` and `card_two`, which are a pair of cards.\nDetermine if this two-card hand can be split into two pairs.\nIf the hand can be split, return the boolean `True` otherwise, return `False`\n\n```python\n>>> can_split_pairs('Q', 'K')\nTrue\n\n>>> can_split_pairs('10', 'A')\nFalse\n```\n\n## 6. Doubling down\n\nWhen the original two cards dealt total 9, 10, or 11 points, a player can place an additional bet equal to their original bet.\nThis is known as \"doubling down\".\n\nDefine the `can_double_down(<card_one>, <card_two>)` function with parameters `card_one` and `card_two`, which are a pair of cards.\nDetermine if the two-card hand can be \"doubled down\", and return the boolean `True` if it can, `False` otherwise.\n\n```python\n>>> can_double_down('A', '9')\nTrue\n\n>>> can_double_down('10', '2')\nFalse\n```\n\n[blackjack]: https://bicyclecards.com/how-to-play/blackjack/\n[standard_deck]: https://en.wikipedia.org/wiki/Standard_52-card_deck",
+      "introduction": "# Introduction\n\n## Comparisons\n\nPython supports the following basic comparison operators:\n\n| Operator | Operation                  | Description                                                               |\n| -------- | -------------------------- | ------------------------------------------------------------------------- |\n| `>`      | \"greater than\"             | `a > b` is `True` if `a` is **strictly** greater in value than `b`        |\n| `<`      | \"less than\"                | `a < b` is `True` if `a` is **strictly** less in value than `b`           |\n| `==`     | \"equal to\"                 | `a == b` is `True` if `a` is **strictly** equal to `b` in value           |\n| `>=`     | \"greater than or equal to\" | `a >= b` is `True` if `a > b` OR `a == b` in value                        |\n| `<=`     | \"less than or equal to\"    | `a <= b` is `True` if `a < b` or `a == b` in value                        |\n| `!=`     | \"not equal to\"             | `a != b` is `True` if `a == b` is `False`                                 |\n| `is`     | \"identity\"                 | `a is b` is `True` if **_and only if_** `a` and `b` are the same _object_ |\n| `is not` | \"negated identity\"         | `a is not b` is `True` if `a` and `b` are **not** the same _object_       |\n| `in`     | \"containment test\"         | `a in b` is `True` if `a` is member, subset, or element of `b`            |\n| `not in` | \"negated containment test\" | `a not in b` is `True` if `a` is not a member, subset, or element of `b`  |\n\nThey all have the same priority (_which is higher than that of [Boolean operations][boolean operations], but lower than that of arithmetic or bitwise operations_).\n\n## Comparison between different data types\n\nObjects that are different types (_except numeric types_) never compare equal by default.\nNon-identical instances of a `class` will also _**not**_ compare as equal unless the `class` defines special [rich comparison][rich comparisons] methods that customize the default `object` comparison behavior.\nCustomizing via `rich comparisons` will be covered in a follow-on exercise.\nFor (much) more detail on this topic, see [Value comparisons][value comparisons] in the Python documentation.\n\nNumeric types are (mostly) an exception to this type matching rule.\nAn `integer` **can** be considered equal to a `float` (_or an [`octal`][octal] equal to a [`hexadecimal`][hex]_), as long as the types can be implicitly converted for comparison.\n\nFor the other numeric types in the Python standard library ([complex][complex numbers], [decimal][decimal numbers], [fractions][rational numbers]), comparison operators are defined where they \"make sense\" (_where implicit conversion does not change the outcome_), but throw a `TypeError` if the underlying objects cannot be accurately converted for comparison.\nFor more information on the rules that python uses for _numeric conversion_, see [arithmetic conversions][arithmetic conversions] in the Python documentation.\n\n```python\n>>> import fractions\n\n# A string cannot be converted to an int.\n>>> 17 == '17'\nFalse\n\n# An int can be converted to float for comparison.\n>>> 17 == 17.0\nTrue\n\n# The fraction 6/3 can be converted to the int 2\n# The int 2 can be converted to 0b10 in binary.\n>>> 6/3 == 0b10\nTrue\n\n# An int can be converted to a complex number with a 0 imaginary part.\n>>> 17 == complex(17)\nTrue\n\n# The fraction 2/5 can be converted to the float 0.4\n>>> 0.4 == 2/5\nTrue\n\n>>> complex(2/5, 1/2) == complex(0.4, 0.5)\nTrue\n```\n\nAny ordered comparison of a number to a `NaN` (_not a number_) type is `False`.\nA confusing side effect of Python's `NaN` definition is that `NaN` never compares equal to `NaN`.\n\n```python\n>>> x = float('NaN')\n\n>>> 3 < x\nFalse\n\n>>> x < 3\nFalse\n\n# NaN never compares equal to NaN\n>>> x == x\nFalse\n```\n\n## Comparing Strings\n\nUnlike numbers, strings (`str`) are compared [_lexicographically_][lexographic order], using their individual Unicode code points (_the result of passing each code point in the `str` to the built-in function [`ord()`][ord], which returns an `int`_).\nIf all code points in both strings match and are _**in the same order**_, the two strings are considered equal.\nThis comparison is done in a 'pair-wise' fashion - first-to-first, second-to-second, etc.\nIn Python 3.x, `str` and `bytes` cannot be directly coerced/compared.\n\n```python\n>>> 'Python' > 'Rust'\nFalse\n\n>>> 'Python' > 'JavaScript'\nTrue\n\n# Examples with Mandarin.\n# hello < goodbye\n>>> '你好' < '再见'\nTrue\n\n# ord() of first characters\n>>> ord('你'), ord('再')\n(20320, 20877)\n\n# ord() of second characters\n>>> ord('好'), ord('见')\n(22909, 35265)\n\n# And with Korean words.\n# Pretty < beautiful.\n>>> '예쁜' < '아름다운'\nFalse\n\n>>> ord('예'), ord('아')\n(50696, 50500)\n```\n\n## Comparison Chaining\n\nComparison operators can be chained _arbitrarily_ -- meaning that they can be used in any combination of any length.\nNote that the evaluation of an expression takes place from `left` to `right`.\n\nAs an example, `x < y <= z` is equivalent to `x < y` `and` `y <= z`, except that `y` is evaluated **only once**.\nIn both cases, `z` is _not_ evaluated **at all** when `x < y` is found to be `False`.\nThis is often called `short-circuit evaluation` - the evaluation stops if the truth value of the expression has already been determined.\n\n`Short circuiting` is supported by various boolean operators, functions, and also by comparison chaining in Python.\nUnlike many other programming languages, including `C`, `C++`, `C#`, and `Java`, chained expressions like `a < b < c` in Python have a conventional [mathematical interpretation][three way boolean comparison] and precedence.\n\n```python\n>>> x = 2\n>>> y = 5\n>>> z = 10\n\n>>> x < y < z\nTrue\n\n>>> x < y > z\nFalse\n\n>>> x > y < z\nFalse\n```\n\n## Comparing object identity\n\nThe operators `is` and `is not` test for object [_identity_][object identity], as opposed to object _value_.\nAn object's identity never changes after creation and can be found by using the [`id()`][id function] function.\n\n`<apple> is <orange>` evaluates to `True` if _**and only if**_ `id(<apple>)` == `id(<orange>)`.\n`<apple> is not <orange>` yields the inverse.\n\nDue to their singleton status, `None` and `NotImplemented` should always be compared to items using `is` and `is not`.\nSee the Python reference docs on [value comparisons][value comparisons none] and [PEP8][pep8 programming recommendations] for more details on this convention.\n\n```python\n>>> my_fav_numbers = [1, 2, 3]\n\n>>> your_fav_numbers = my_fav_numbers\n\n>>> my_fav_numbers is your_fav_numbers\nTrue\n\n# The returned id will differ by system and python version.\n>>> id(my_fav_numbers)\n4517478208\n\n# your_fav_numbers is only an alias pointing to the original my_fav_numbers object.\n# Assigning a new name does not create a new object.\n>>> id(your_fav_numbers)\n4517478208\n\n\n>>> my_fav_numbers is not your_fav_numbers\nFalse\n\n>>> my_fav_numbers is not None\nTrue\n\n>>> my_fav_numbers is NotImplemented\nFalse\n```\n\n## Membership comparisons\n\nThe operators `in` and `not in` test for _membership_.\n`<fish> in <soup>` evaluates to `True` if `<fish>` is a member of `<soup>` (_if `<fish>` is a subset of or is contained within `<soup>`_), and evaluates `False` otherwise.\n`<fish> not in <soup>` returns the negation, or _opposite of_ `<fish> in <soup>`.\n\nFor string and bytes types, `<name> in <fullname>` is `True` _**if and only if**_ `<name>` is a substring of `<fullname>`.\n\n```python\n# A set of lucky numbers.\n>>> lucky_numbers = {11, 22, 33}\n>>> 22 in lucky_numbers\nTrue\n\n>>> 44 in lucky_numbers\nFalse\n\n# A dictionary of employee information.\n>>> employee = {'name': 'John Doe', \n                'id': 67826, 'age': 33, \n                'title': 'ceo'}\n\n# Checking for the membership of certain keys.\n>>> 'age' in employee\nTrue\n\n>>> 33 in employee\nFalse\n\n>>> 'lastname' not in employee\nTrue\n\n# Checking for substring membership\n>>> name = 'Super Batman'\n>>> 'Bat' in name\nTrue\n\n>>> 'Batwoman' in name\nFalse\n```\n\n[arithmetic conversions]: https://docs.python.org/3/reference/expressions.html?highlight=number%20conversion#arithmetic-conversions\n[boolean operations]: https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not\n[complex numbers]: https://docs.python.org/3/library/functions.html#complex\n[decimal numbers]: https://docs.python.org/3/library/decimal.html\n[hex]: https://docs.python.org/3/library/functions.html?highlight=hex#hex\n[id function]: https://docs.python.org/3/library/functions.html#id\n[lexographic order]: https://en.wikipedia.org/wiki/Lexicographic_order\n[object identity]: https://docs.python.org/3/reference/datamodel.html\n[octal]: https://docs.python.org/3/library/functions.html?#oct\n[ord]: https://docs.python.org/3/library/functions.html#ord\n[pep8 programming recommendations]: https://pep8.org/#programming-recommendations\n[rational numbers]: https://docs.python.org/3/library/fractions.html\n[rich comparisons]: https://docs.python.org/3/reference/datamodel.html#object.__lt__\n[three way boolean comparison]: https://en.wikipedia.org/wiki/Three-way_comparison\n[value comparisons none]: https://docs.python.org/3/reference/expressions.html?highlight=none#value-comparisons\n[value comparisons]: https://docs.python.org/3/reference/expressions.html?highlight=nan#value-comparisons",
+      "skills": [
+        "comparisons"
+      ],
+      "prerequisites": [
+        "basics",
+        "bools",
+        "conditionals"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "black-jack",
+        "uuid": "e1a6075e-0c5e-48cd-8c50-69140961a06a",
+        "url": "https://exercism.org/tracks/python/exercises/black-jack",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/black-jack"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-little-sisters-vocab",
+      "title": "Little Sister's Vocabulary",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions for creating, transforming, and adding prefixes to strings.\"\"\"\n\n\ndef add_prefix_un(word):\n    \"\"\"Take the given word and add the 'un' prefix.\n\n    Parameters:\n        word (str): The root word.\n\n    Returns:\n        str: Root word prepended with 'un'.\n    \"\"\"\n\n    pass\n\n\ndef make_word_groups(vocab_words):\n    \"\"\"Transform a list containing a prefix and words.\n\n    Parameters:\n        vocab_words (list[str]): Vocabulary words with prefix at first index.\n\n    Returns:\n        str: Prefix followed by vocabulary words with prefix applied.\n\n    This function takes a `vocab_words` list of strings and returns a string\n    with the prefix and the words with prefix applied, separated by ' :: '.\n\n    Examples:\n        >>> list('en', 'close', 'joy', 'lighten')\n        'en :: enclose :: enjoy :: enlighten'.\n\n    \"\"\"\n\n    pass\n\n\ndef remove_suffix_ness(word):\n    \"\"\"Remove the suffix from the word while keeping spelling in mind.\n\n    Parameters:\n        word (str): Word to remove suffix from.\n\n    Returns:\n        str: Word with suffix removed & spelling adjusted.\n\n    Examples:\n        >>> remove_suffix_ness('heaviness')\n        'heavy'\n\n        >>> remove_suffix_ness('sadness')\n        'sad'\n\n    \"\"\"\n\n    pass\n\n\ndef adjective_to_verb(sentence, index):\n    \"\"\"Change the adjective within the sentence to a verb.\n\n    Parameters:\n        sentence (str): The word used in a sentence as an adjective.\n        index (int): Index of the adjective to remove and transform.\n\n    Returns:\n        str: The extracted adjective in verb form.\n\n    Examples:\n        >>> adjective_to_verb('It got dark as the sun set.', 2)\n        'darken'\n\n        >>> adjective_to_verb('The ink stains her fingers black.', -1)\n        'blacken'\n\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "add_prefix_un('happy')",
+          "expected": "'unhappy'"
+        },
+        {
+          "call": "make_word_groups(['en', 'close', 'joy', 'lighten'])",
+          "expected": "'en :: enclose :: enjoy :: enlighten'"
+        },
+        {
+          "call": "remove_suffix_ness('heaviness')",
+          "expected": "'heavy'"
+        },
+        {
+          "call": "remove_suffix_ness('sadness')",
+          "expected": "'sad'"
+        },
+        {
+          "call": "adjective_to_verb('It got dark as the sun set.', 2)",
+          "expected": "'darken'"
+        },
+        {
+          "call": "adjective_to_verb('I need to make that bright.', -1)",
+          "expected": "'brighten'"
+        }
+      ],
+      "instructions": "# Instructions\n\nYou are helping your younger sister with her English vocabulary homework, which she is finding very tedious.\n Her class is learning to create new words by adding _prefixes_ and _suffixes_.\n Given a set of words, the teacher is looking for correctly transformed words with correct spelling by adding the prefix to the beginning or the suffix to the ending.\n\nThe assignment has four activities, each with a set of text or words to work with.\n\n\n## 1. Add a prefix to a word\n\nOne of the most common prefixes in English is `un`, meaning \"not\".\n In this activity, your sister needs to make negative, or \"not\" words by adding `un` to them.\n\nImplement the `add_prefix_un(<word>)` function that takes `word` as a parameter and returns a new `un` prefixed word:\n\n\n```python\n>>> add_prefix_un(\"happy\")\n'unhappy'\n\n>>> add_prefix_un(\"manageable\")\n'unmanageable'\n```\n\n\n## 2. Add prefixes to word groups\n\nThere are four more common prefixes that your sister's class is studying:\n `en` (_meaning to 'put into' or 'cover with'_),\n `pre` (_meaning 'before' or 'forward'_),\n `auto` (_meaning 'self' or 'same'_),\n  and `inter` (_meaning 'between' or 'among'_).\n\n In this exercise, the class is creating groups of vocabulary words using these prefixes, so they can be studied together.\n Each prefix comes in a list with common words it's used with.\n The students need to apply the prefix and produce a string that shows the prefix applied to all of the words.\n\nImplement the `make_word_groups(<vocab_words>)` function that takes a `vocab_words` as a parameter in the following form:\n `[<prefix>, <word_1>, <word_2> .... <word_n>]`, and returns a string with the prefix applied to each word that looks like:\n  `'<prefix> :: <prefix><word_1> :: <prefix><word_2> :: <prefix><word_n>'`.\n\nCreating a `for` or `while` loop to process the input is not needed here.\nThink carefully about which string methods (and delimiters) you could use instead.\n\n\n```python\n>>> make_word_groups(['en', 'close', 'joy', 'lighten'])\n'en :: enclose :: enjoy :: enlighten'\n\n>>> make_word_groups(['pre', 'serve', 'dispose', 'position'])\n'pre :: preserve :: predispose :: preposition'\n\n>> make_word_groups(['auto', 'didactic', 'graph', 'mate'])\n'auto :: autodidactic :: autograph :: automate'\n\n>>> make_word_groups(['inter', 'twine', 'connected', 'dependent'])\n'inter :: intertwine :: interconnected :: interdependent'\n```\n\n\n## 3. Remove a suffix from a word\n\n`ness` is a common suffix that means _'state of being'_.\n In this activity, your sister needs to find the original root word by removing the `ness` suffix.\n  But of course there are pesky spelling rules: If the root word originally ended in a consonant followed by a 'y', then the 'y' was changed to 'i'.\n Removing 'ness' needs to restore the 'y' in those root words. e.g. `happiness` --> `happi` --> `happy`.\n\nImplement the `remove_suffix_ness(<word>)` function that takes in a `word`, and returns the root word without the `ness` suffix.\n\n\n```python\n>>> remove_suffix_ness(\"heaviness\")\n'heavy'\n\n>>> remove_suffix_ness(\"sadness\")\n'sad'\n```\n\n## 4. Extract and transform a word\n\nSuffixes are often used to change the part of speech a word is assigned to.\n A common practice in English is \"verbing\" or \"verbifying\" -- where an adjective _becomes_ a verb by adding an `en` suffix.\n\nIn this task, your sister is going to practice \"verbing\" words by extracting an adjective from a sentence and turning it into a verb.\n Fortunately, all the words that need to be transformed here are \"regular\" - they don't need spelling changes to add the suffix.\n\nImplement the `adjective_to_verb(<sentence>, <index>)` function that takes two parameters.\n A `sentence` using the vocabulary word, and the `index` of the word, once that sentence is split apart.\n The function should return the extracted adjective as a verb.\n\n\n```python\n>>> adjective_to_verb('I need to make that bright.', -1 )\n'brighten'\n\n>>> adjective_to_verb('It got dark as the sun set.', 2)\n'darken'\n```",
+      "introduction": "# Introduction\n\nA `str` in Python is an [immutable sequence][text sequence] of [Unicode code points][unicode code points].\nThese could include letters, diacritical marks, positioning characters, numbers, currency symbols, emoji, punctuation, space and line break characters, and more.\n Being immutable, a `str` object's value in memory doesn't change; methods that appear to modify a string return a new copy or instance of that `str` object.\n\n\nA `str` literal can be declared via single `'` or double `\"` quotes. The escape `\\` character is available as needed.\n\n\n```python\n\n>>> single_quoted = 'These allow \"double quoting\" without \"escape\" characters.'\n\n>>> double_quoted = \"These allow embedded 'single quoting', so you don't have to use an 'escape' character.\"\n\n>>> escapes = 'If needed, a \\'slash\\' can be used as an escape character within a string when switching quote styles won\\'t work.'\n```\n\nMulti-line strings are declared with `'''` or `\"\"\"`.\n\n\n```python\n>>> triple_quoted =  '''Three single quotes or \"double quotes\" in a row allow for multi-line string literals.\n  Line break characters, tabs and other whitespace are fully supported.\n\n  You\\'ll most often encounter these as \"doc strings\" or \"doc tests\" written just below the first line of a function or class definition.\n    They\\'re often used with auto documentation ✍ tools.\n    '''\n```\n\nStrings can be concatenated using the `+` operator.\n This method should be used sparingly, as it is not very performant or easily maintained.\n\n\n```python\nlanguage = \"Ukrainian\"\nnumber = \"nine\"\nword = \"дев'ять\"\n\nsentence = word + \" \" + \"means\" + \" \" + number + \" in \" + language + \".\"\n\n>>> print(sentence)\n...\n\"дев'ять means nine in Ukrainian.\"\n```\n\nIf a `list`, `tuple`, `set` or other collection of individual strings needs to be combined into a single `str`, [`<str>.join(<iterable>)`][str-join], is a better option:\n\n\n```python\n# str.join() makes a new string from the iterables elements.\n>>> chickens = [\"hen\", \"egg\", \"rooster\"] # Lists are iterable.\n>>> ' '.join(chickens)\n'hen egg rooster'\n\n# Any string can be used as the joining element.\n>>> ' :: '.join(chickens)\n'hen :: egg :: rooster'\n\n>>> ' 🌿 '.join(chickens)\n'hen 🌿 egg 🌿 rooster'\n\n\n# Any iterable can be used as input.\n>>> flowers = (\"rose\", \"daisy\", \"carnation\")  # Tuples are iterable.\n>>> '*-*'.join(flowers)\n'rose*-*daisy*-*carnation'\n\n>>> flowers = {\"rose\", \"daisy\", \"carnation\"}  # Sets are iterable, but output order is not guaranteed.\n>>> '*-*'.join(flowers)\n'rose*-*carnation*-*daisy'\n\n>>> phrase = \"This is my string\"  # Strings are iterable, but be careful!\n>>> '..'.join(phrase)\n'T..h..i..s.. ..i..s.. ..m..y.. ..s..t..r..i..n..g'\n\n\n# Separators are inserted **between** elements, but can be any string (including spaces).\n# This can be exploited for interesting effects.\n>>> under_words = ['under', 'current', 'sea', 'pin', 'dog', 'lay']\n>>> separator = ' ⤴️ under'\n>>> separator.join(under_words)\n'under ⤴️ undercurrent ⤴️ undersea ⤴️ underpin ⤴️ underdog ⤴️ underlay'\n\n# The separator can be composed different ways, as long as the result is a string.\n>>> upper_words = ['upper', 'crust', 'case', 'classmen', 'most', 'cut']\n>>> separator = ' 🌟 ' + upper_words[0]\n>>> separator.join(upper_words)\n 'upper 🌟 uppercrust 🌟 uppercase 🌟 upperclassmen 🌟 uppermost 🌟 uppercut'\n```\n\nCode points within a `str` can be referenced by `0-based index` number from the left:\n\n\n```python\ncreative = '창의적인'\n\n>>> creative[0]\n'창'\n\n>>> creative[2]\n'적'\n\n>>> creative[3]\n'인'\n```\n\nIndexing also works from the right, starting with a `-1-based index`:\n\n\n```python\ncreative = '창의적인'\n\n>>> creative[-4]\n'창'\n\n>>> creative[-2]\n'적'\n\n>>> creative[-1]\n'인'\n\n```\n\nThere is no separate “character” or \"rune\" type in Python, so indexing a string produces a new `str` of length 1:\n\n\n```python\n\n>>> website = \"exercism\"\n>>> type(website[0])\n<class 'str'>\n\n>>> len(website[0])\n1\n\n>>> website[0] == website[0:1] == 'e'\nTrue\n```\n\nSubstrings can be selected via _slice notation_, using [`<str>[<start>:stop:<step>]`][common sequence operations] to produce a new string.\n Results exclude the `stop` index.\n If no `start` is given, the starting index will be 0.\n If no `stop` is given, the `stop` index will be the end of the string.\n\n\n```python\nmoon_and_stars = '🌟🌟🌙🌟🌟⭐'\nsun_and_moon = '🌞🌙🌞🌙🌞🌙🌞🌙🌞'\n\n>>> moon_and_stars[1:4]\n'🌟🌙🌟'\n\n>>> moon_and_stars[:3]\n'🌟🌟🌙'\n\n>>> moon_and_stars[3:]\n'🌟🌟⭐'\n\n>>> moon_and_stars[:-1]\n'🌟🌟🌙🌟🌟'\n\n>>> moon_and_stars[:-3]\n'🌟🌟🌙'\n\n>>> sun_and_moon[::2]\n'🌞🌞🌞🌞🌞'\n\n>>> sun_and_moon[:-2:2]\n'🌞🌞🌞🌞'\n\n>>> sun_and_moon[1:-1:2]\n'🌙🌙🌙🌙'\n```\n\nStrings can also be broken into smaller strings via [`<str>.split(<separator>)`][str-split], which will return a `list` of substrings.\n The list can then be further indexed or split, if needed.\n Using `<str>.split()` without any arguments will split the string on whitespace.\n\n\n```python\n>>> cat_ipsum = \"Destroy house in 5 seconds mock the hooman.\"\n>>> cat_ipsum.split()\n...\n['Destroy', 'house', 'in', '5', 'seconds', 'mock', 'the', 'hooman.']\n\n\n>>> cat_ipsum.split()[-1]\n'hooman.'\n\n\n>>> cat_words = \"feline, four-footed, ferocious, furry\"\n>>> cat_words.split(', ')\n...\n['feline', 'four-footed', 'ferocious', 'furry']\n```\n\nSeparators for `<str>.split()` can be more than one character.\nThe **whole string** is used for split matching.\n\n\n```python\n\n>>> colors = \"\"\"red,\norange,\ngreen,\npurple,\nyellow\"\"\"\n\n>>> colors.split(',\\n')\n['red', 'orange', 'green', 'purple', 'yellow']\n```\n\nStrings support all [common sequence operations][common sequence operations].\n Individual code points can be iterated through in a loop via `for item in <str>`.\n Indexes _with_ items can be iterated through in a loop via `for index, item in enumerate(<str>)`.\n\n\n```python\n\n>>> exercise = 'လေ့ကျင့်'\n\n# Note that there are more code points than perceived glyphs or characters\n>>> for code_point in exercise:\n...    print(code_point)\n...\nလ\nေ\n့\nက\nျ\nင\n်\n့\n\n# Using enumerate will give both the value and index position of each element.\n>>> for index, code_point in enumerate(exercise):\n...    print(index, \": \", code_point)\n...\n0 :  လ\n1 :  ေ\n2 :  ့\n3 :  က\n4 :  ျ\n5 :  င\n6 :  ်\n7 :  ့\n```\n\n\n[common sequence operations]: https://docs.python.org/3/library/stdtypes.html#common-sequence-operations\n[str-join]: https://docs.python.org/3/library/stdtypes.html#str.join\n[str-split]: https://docs.python.org/3/library/stdtypes.html#str.split\n[text sequence]: https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str\n[unicode code points]: https://stackoverflow.com/questions/27331819/whats-the-difference-between-a-character-a-code-point-a-glyph-and-a-grapheme",
+      "skills": [
+        "strings"
+      ],
+      "prerequisites": [
+        "basics",
+        "conditionals"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "little-sisters-vocab",
+        "uuid": "5a9b42fb-ddf4-424b-995d-f9952ea63c37",
+        "url": "https://exercism.org/tracks/python/exercises/little-sisters-vocab",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/little-sisters-vocab"
+        }
+      ]
+    },
+    {
+      "id": "exercism-python-card-games",
+      "title": "Card Games",
+      "kind": "lesson",
+      "practiceOnly": true,
+      "points": 0,
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "mode": "function",
+      "starter": "\"\"\"Functions for tracking poker hands and assorted card tasks.\n\nPython list documentation: https://docs.python.org/3/tutorial/datastructures.html\n\"\"\"\n\n\ndef get_rounds(number):\n    \"\"\"Create a list containing the current and next two round numbers.\n\n    Parameters:\n        number (int): The current round number.\n\n    Returns:\n        list: The current round number and the two that follow.\n    \"\"\"\n\n    pass\n\n\ndef concatenate_rounds(rounds_1, rounds_2):\n    \"\"\"Concatenate two lists of round numbers.\n\n    Parameters:\n        rounds_1 (list): The first rounds played.\n        rounds_2 (list): The second group of rounds played.\n\n    Returns:\n        list:  All rounds played.\n    \"\"\"\n\n    pass\n\n\ndef list_contains_round(rounds, number):\n    \"\"\"Check if the list of rounds contains the specified number.\n\n    Parameters:\n        rounds (list): The rounds played.\n        number (int): The round number.\n\n    Returns:\n        bool: Was the round played?\n    \"\"\"\n\n    pass\n\n\ndef card_average(hand):\n    \"\"\"Calculate and returns the average card value from the list.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        float: The average value of the cards in the hand.\n    \"\"\"\n\n    pass\n\n\ndef approx_average_is_average(hand):\n    \"\"\"Return if the (average of first and last card values) OR ('middle' card) == calculated average.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        bool: Does one of the approximate averages equal the `true average`?\n    \"\"\"\n\n    pass\n\n\ndef average_even_is_average_odd(hand):\n    \"\"\"Return if the (average of even indexed card values) == (average of odd indexed card values).\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        bool: Are the even and odd averages equal?\n    \"\"\"\n\n    pass\n\n\ndef maybe_double_last(hand):\n    \"\"\"Multiply a Jack card value in the last index position by 2.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        list: The hand with Jacks (if present) value doubled.\n    \"\"\"\n\n    pass\n",
+      "cases": [
+        {
+          "call": "get_rounds(27)",
+          "expected": "[27, 28, 29]"
+        },
+        {
+          "call": "concatenate_rounds([27, 28, 29], [35, 36])",
+          "expected": "[27, 28, 29, 35, 36]"
+        },
+        {
+          "call": "list_contains_round([27, 28, 29, 35, 36], 29)",
+          "expected": "True"
+        },
+        {
+          "call": "list_contains_round([27, 28, 29, 35, 36], 30)",
+          "expected": "False"
+        },
+        {
+          "call": "card_average([5, 6, 7])",
+          "expected": "6.0"
+        },
+        {
+          "call": "approx_average_is_average([1, 2, 3])",
+          "expected": "True"
+        },
+        {
+          "call": "approx_average_is_average([1, 2, 3, 5, 9])",
+          "expected": "False"
+        },
+        {
+          "call": "average_even_is_average_odd([1, 2, 3])",
+          "expected": "True"
+        },
+        {
+          "call": "average_even_is_average_odd([1, 2, 3, 4])",
+          "expected": "False"
+        },
+        {
+          "call": "maybe_double_last([5, 9, 11])",
+          "expected": "[5, 9, 22]"
+        },
+        {
+          "call": "maybe_double_last([5, 9, 10])",
+          "expected": "[5, 9, 10]"
+        }
+      ],
+      "instructions": "# Instructions\n\nElyse is really looking forward to playing some poker (and other card games) during her upcoming trip to Vegas.\n Being a big fan of \"self-tracking\" she wants to put together some small functions that will help her with tracking tasks and has asked for your help thinking them through.\n\n## 1. Tracking Poker Rounds\n\nElyse is especially fond of poker, and wants to track how many rounds she plays - and _which rounds_ those are.\n Every round has its own number, and every table shows the round number currently being played.\n Elyse chooses a table and sits down to play her first round. She plans on playing three rounds.\n\nImplement a function `get_rounds(<round_number>)` that takes the current round number and returns a single `list` with that round and the _next two_ that are coming up:\n\n```python\n>>> get_rounds(27)\n[27, 28, 29]\n```\n\n## 2. Keeping all Rounds in the Same Place\n\nElyse played a few rounds at the first table, then took a break and played some more rounds at a second table ... but ended up with a different list for each table!\n She wants to put the two lists together, so she can track all of the poker rounds in the same place.\n\nImplement a function `concatenate_rounds(<rounds_1>, <rounds_2>)` that takes two lists and returns a single `list` consisting of all the rounds in the first `list`, followed by all the rounds in the second `list`:\n\n```python\n>>> concatenate_rounds([27, 28, 29], [35, 36])\n[27, 28, 29, 35, 36]\n```\n\n## 3. Finding Prior Rounds\n\nTalking about some of the prior Poker rounds, another player remarks how similarly two of them played out.\n Elyse is not sure if she played those rounds or not.\n\nImplement a function `list_contains_round(<rounds>, <round_number>)` that takes two arguments, a list of rounds played and a round number.\n The function will return `True` if the round is in the list of rounds played, `False` if not:\n\n```python\n>>> list_contains_round([27, 28, 29, 35, 36], 29)\nTrue\n\n>>> list_contains_round([27, 28, 29, 35, 36], 30)\nFalse\n```\n\n## 4. Averaging Card Values\n\nElyse wants to try out a new game called Black Joe.\n It's similar to Black Jack - where your goal is to have the cards in your hand add up to a target value - but in Black Joe the goal is to get the _average_ of the card values to be 7.\n The average can be found by summing up all the card values and then dividing that sum by the number of cards in the hand.\n\nImplement a function `card_average(<hand>)` that will return the average value of a hand of Black Joe.\n\n```python\n>>> card_average([5, 6, 7])\n6.0\n```\n\n## 5. Alternate Averages\n\nIn Black Joe, speed is important. Elyse is going to try and find a faster way of finding the average.\n\nShe has thought of two ways of getting an _average-like_ number:\n\n- Take the average of the _first_ and _last_ number in the hand.\n- Using the median (middle card) of the hand.\n  \nImplement the function `approx_average_is_average(<hand>)`, given `hand`, a list containing the values of the cards in your hand.\n\nReturn `True` if either _one_ `or` _both_ of the, above named, strategies result in a number _equal_ to the _actual average_.\n\nNote: _The length of all hands are odd, to make finding a median easier._\n\n```python\n>>> approx_average_is_average([1, 2, 3])\nTrue\n\n>>> approx_average_is_average([2, 3, 4, 8, 8])\nTrue\n\n>>> approx_average_is_average([1, 2, 3, 5, 9])\nFalse\n```\n\n## 6. More Averaging Techniques\n\nIntrigued by the results of her averaging experiment, Elyse is wondering if taking the average of the cards at the _even_ positions versus the average of the cards at the _odd_ positions would give the same results.\n Time for another test function!\n\nImplement a function `average_even_is_average_odd(<hand>)` that returns a Boolean indicating if the average of the cards at even indexes is the same as the average of the cards at odd indexes.\n\n```python\n>>> average_even_is_average_odd([1, 2, 3])\nTrue\n\n>>> average_even_is_average_odd([1, 2, 3, 4])\nFalse\n```\n\n## 7. Bonus Round Rules\n\nEvery 11th hand in Black Joe is a bonus hand with a bonus rule: if the last card you draw is a Jack, you double its value.\n\nImplement a function `maybe_double_last(<hand>)` that takes a hand and checks if the last card is a Jack (11).\n If the last card **is** a Jack (11), double its value before returning the hand.\n\n```python\n>>> hand = [5, 9, 11]\n>>> maybe_double_last(hand)\n[5, 9, 22]\n\n>>> hand = [5, 9, 10]\n>>> maybe_double_last(hand)\n[5, 9, 10]\n```",
+      "introduction": "# Introduction\n\nA [`list`][list] is a mutable collection of items in _sequence_.\nLike most collections (_see the built-ins [`tuple`][tuple], [`dict`][dict] and [`set`][set]_), lists can hold reference to any (or multiple) data type(s) - including other lists.\nLike any [sequence][sequence type], items can be accessed via `0-based index` number from the left and `-1-based index` from the right.\nLists can be copied in whole or in part via [slice notation][slice notation] or `<list>.copy()`.\n\nLists support both [common][common sequence operations] and [mutable][mutable sequence operations] sequence operations such as `min()`/`max()`, `<list>.index()`, `<list>.append()` and `<list>.reverse()`.\nList elements can be iterated over using the `for item in <list>` construct.\n `for index, item in enumerate(<list>)` can be used when both the element index and the element value are needed.\n\nUnder the hood, `lists` are implemented as [dynamic arrays][dynamic array] -- similar to Java's [`ArrayList`][arraylist] type, and are most often used to store groups of similar data (_strings, numbers, sets etc._) of unknown length.\nLists are an extremely flexible and useful data structure and many built-in methods and operations in Python produce lists as their output.\n\n\n## Construction\n\nA `list` can be declared as a _literal_ with square `[]` brackets and commas between elements:\n\n\n```python\n>>> no_elements = []\n\n>>> no_elements\n[]\n\n>>> one_element = [\"Guava\"]\n\n>>> one_element\n['Guava']\n\n>>> elements_separated_with_commas = [\"Parrot\", \"Bird\", 334782]\n\n>>> elements_separated_with_commas\n['Parrot', 'Bird', 334782]\n```\n\nFor readability, line breaks can be used when there are many elements or nested data structures within a `list`:\n\n\n```python\n>>> lots_of_entries = [\n      \"Rose\",\n      \"Sunflower\",\n      \"Poppy\",\n      \"Pansy\",\n      \"Tulip\",\n      \"Fuchsia\",\n      \"Cyclamen\",\n      \"Lavender\"\n   ]\n   \n>>> lots_of_entries\n['Rose', 'Sunflower', 'Poppy', 'Pansy', 'Tulip', 'Fuchsia', 'Cyclamen', 'Lavender']\n\n# Each data structure is on its own line to help clarify what they are.\n>>> nested_data_structures = [\n      {\"fish\": \"gold\", \"monkey\": \"brown\", \"parrot\": \"grey\"},\n      (\"fish\", \"mammal\", \"bird\"),\n      ['water', 'jungle', 'sky']\n   ]\n   \n>>> nested_data_structures\n[{'fish': 'gold', 'monkey': 'brown', 'parrot': 'grey'}, ('fish', 'mammal', 'bird'), ['water', 'jungle', 'sky']]\n```\n\nThe `list()` constructor can be used empty or with an _iterable_ as an argument.\n Elements in the iterable are cycled through by the constructor and added to the `list` in order:\n\n\n```python\n>>> no_elements = list()\n\n>>> no_elements\n[]\n\n# The tuple is unpacked and each element is added.\n>>> multiple_elements_from_tuple = list((\"Parrot\", \"Bird\", 334782))\n\n>>> multiple_elements_from_tuple\n['Parrot', 'Bird', 334782]\n\n# The set is unpacked and each element is added.\n>>> multiple_elements_from_set = list({2, 3, 5, 7, 11})\n\n>>> multiple_elements_from_set\n[2, 3, 5, 7, 11]\n```\n\nResults when using a `list` constructor with a `string` or a `dict` may be surprising:\n\n\n```python\n# String elements (Unicode code points) are iterated through and added *individually*.\n>>> multiple_elements_string = list(\"Timbuktu\")\n\n>>> multiple_elements_string\n['T', 'i', 'm', 'b', 'u', 'k', 't', 'u']\n\n# Unicode separators and positioning code points are also added *individually*.\n>>> multiple_code_points_string = list('अभ्यास')\n\n>>> multiple_code_points_string\n['अ', 'भ', '्', 'य', 'ा', 'स']\n\n# The iteration default for dictionaries is over the keys, so only key data is inserted into the list.\n>>> source_data = {\"fish\": \"gold\", \"monkey\": \"brown\"}\n\n>>> multiple_elements_dict_1 = list(source_data)\n['fish', 'monkey']\n```\n\nBecause the `list` constructor will only take _iterables_ (or nothing) as arguments, objects that are _not_ iterable will throw a type error.\n Consequently, it is much easier to create a one-item `list` via the literal method.\n\n```python\n# Numbers are not iterable, and so attempting to create a list with a number passed to the constructor fails.\n>>> one_element = list(16)\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nTypeError: 'int' object is not iterable\n\n# Tuples *are* iterable, so passing a one-element tuple to the constructor does work, but it's awkward\n>>> one_element_from_iterable = list((16,))\n\n>>> one_element_from_iterable\n[16]\n```\n\n## Accessing elements\n\nItems inside lists (_as well as items in other sequence types `str` & `tuple`_) can be accessed via `0-based index` and _bracket notation_.\n Indexes can be from **`left`** --> **`right`** (_starting at zero_) or **`right`** --> **`left`** (_starting at -1_).\n\n\n<table>\n<tr>\n  <td style=\"vertical-align: top\"> index from left ⟹<br><br><br><br><br><br><br></td><td style=\"vertical-align: middle\">\n\n|  0<br>👇🏾 \t|  1<br>👇🏾 \t|  2<br>👇🏾 \t|  3<br>👇🏾 \t|  4<br>👇🏾 \t|  5<br>👇🏾 \t|\n|:--------:\t|:--------:\t|:--------:\t|:--------:\t|:--------:\t|:--------:\t|\n|     P    \t|     y    \t|     t    \t|     h    \t|     o    \t|     n    \t|\n| 👆🏾<br>-6 \t| 👆🏾<br>-5 \t| 👆🏾<br>-4 \t| 👆🏾<br>-3 \t| 👆🏾<br>-2 \t| 👆🏾<br>-1 \t|\n</td><td style=\"vertical-align: bottom\"><br><br><br><br><br>⟸ index from right</td>\n</tr>\n</table>\n\n\n```python\n>>> breakfast_foods = [\"Oatmeal\", \"Fruit Salad\", \"Eggs\", \"Toast\"]\n\n# Oatmeal is at index 0 or index -4.\n>>> breakfast_foods[0]\n'Oatmeal'\n\n>>> breakfast_foods[-4]\n'Oatmeal'\n\n# Eggs are at index -2 or 2\n>>> breakfast_foods[-2]\n'Eggs'\n\n>>> breakfast_foods[2]\n'Eggs'\n\n# Toast is at -1\n>>> breakfast_foods[-1]\n'Toast'\n```\n\nA section of the elements inside a `list` can be accessed via _slice notation_ (`<list>[start:stop]`).\n A _slice_ is defined as an element sequence at position `index`, such that `start <= index < stop`.\n _Slicing_ returns a copy of the \"sliced\" items and does not modify the original `list`.\n\n\nA `step` parameter can also be used `[start:stop:step]` to \"skip over\" or filter the `list` elements (_for example, a `step` of 2 will select every other element in the range_):\n\n\n```python\n>>> colors = [\"Red\", \"Purple\", \"Green\", \"Yellow\", \"Orange\", \"Pink\", \"Blue\", \"Grey\"]\n\n# If there is no step parameter, the step is assumed to be 1.\n>>> middle_colors = colors[2:6]\n\n>>> middle_colors\n['Green', 'Yellow', 'Orange', 'Pink']\n\n# If the start or stop parameters are omitted, the slice will\n# start at index zero, and will stop at the end of the list.\n>>> primary_colors = colors[::3]\n\n>>> primary_colors\n['Red', 'Yellow', 'Blue']\n```\n\n## Working with lists\n\nThe usage of the built-in `sum()` function on a list will return the sum of all the numbers in the list:\n\n```python\n>>> number_list = [1, 2, 3, 4]\n>>> sum(number_list)\n10\n```\n\nYou can also get the _length_ of a list by using the `len()` function:\n\n```python\n>>> long_list = [\"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\", \"H\", \"I\", \"J\"]\n>>> len(long_list)\n10\n```\n\nLists can be also combined in various ways:\n\n```python\n# Using the plus + operator unpacks each list and creates a new list, but it is not efficient.\n>>> new_via_concatenate = [\"George\", 5] + [\"cat\", \"Tabby\"]\n\n>>> new_via_concatenate\n['George', 5, 'cat', 'Tabby']\n\n# Likewise, using the multiplication operator * is the equivalent of using + n times.\n>>> first_group = [\"cat\", \"dog\", \"elephant\"]\n>>> multiplied_group = first_group * 3\n\n>>> multiplied_group\n['cat', 'dog', 'elephant', 'cat', 'dog', 'elephant', 'cat', 'dog', 'elephant']\n```\n\nLists supply an _iterator_, and can be looped through/over in the same manner as other _sequence types_.\n\n```python\n#  Looping through the list and printing out each element.\n>>> colors = [\"Orange\", \"Green\", \"Grey\", \"Blue\"]\n\n>>> for item in colors:\n...     print(item)\n...\nOrange\nGreen\nGrey\nBlue\n```\n\n_For a more in-depth explanation, of `loops` and `iterators`, complete the `loops` concept._\n\n[arraylist]: https://beginnersbook.com/2013/12/java-arraylist/\n[common sequence operations]: https://docs.python.org/3/library/stdtypes.html#common-sequence-operations\n[dict]: https://docs.python.org/3/library/stdtypes.html#dict\n[dynamic array]: https://en.wikipedia.org/wiki/Dynamic_array\n[list]: https://docs.python.org/3/library/stdtypes.html#list\n[mutable sequence operations]: https://docs.python.org/3/library/stdtypes.html#typesseq-mutable\n[sequence type]: https://docs.python.org/3/library/stdtypes.html#sequence-types-list-tuple-range\n[set]: https://docs.python.org/3/library/stdtypes.html#set\n[slice notation]: https://docs.python.org/3/reference/expressions.html#slicings\n[tuple]: https://docs.python.org/3/library/stdtypes.html#tuple",
+      "skills": [
+        "lists"
+      ],
+      "prerequisites": [
+        "conditionals",
+        "strings"
+      ],
+      "source": {
+        "provider": "Exercism",
+        "id": "card-games",
+        "uuid": "d76958ce-3a5b-4e4c-9388-b109f67cf23a",
+        "url": "https://exercism.org/tracks/python/exercises/card-games",
+        "repository": "https://github.com/exercism/python",
+        "revision": "479f11b44b02337b0413e805b948491c2179615a",
+        "license": "MIT",
+        "licenseText": "MIT License\n\nCopyright (c) 2021 Exercism\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      },
+      "learningResources": [
+        {
+          "title": "Original Exercism activity",
+          "provider": "Exercism",
+          "type": "external_lesson",
+          "url": "https://exercism.org/tracks/python/exercises/card-games"
+        }
+      ]
+    }
+  ]
+}
