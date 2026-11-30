@@ -7,12 +7,13 @@ order: 2
 
 # Week of Nov. 30
 
-## [CodeHS](https://codehs.com/)
+## [CodeHS](https://codehs.com/) - Html - Structuring Websites
 
 > - Log in with Google so that your work will be connected to Google Classroom
 > - If you do not login with Google, I will not be able to grade your work
 
-### Html - Structuring Websites
+Complete the following lessons in the **Html - Structuring Websites** unit:
+
 - Introduction to HTML
 - Structure of an HTML Page
 - Formatting Text
