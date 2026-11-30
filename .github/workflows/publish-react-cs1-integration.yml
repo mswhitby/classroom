@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: publish-react-cs1-integration
+  group: classroom-content-publish
   cancel-in-progress: false
 jobs:
   publish:
@@ -23,14 +23,31 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground-react
-          ref: 351a91fa40dba069906caa1a99f72ace082b0e89
+          ref: e6954717892e977d7f221cabacff1ea82fa1d8c0
           path: react
       - name: Checkout verified canonical read-only account bridge
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground
-          ref: 82ba94ab707ae71db8ebec3cdbdd0dfbe0e45a8b
+          ref: af23aac73efca8cf6cee29841dd719ec3ff170aa
           path: playground
+      - name: Checkout reviewed CS1 pilot importer
+        uses: actions/checkout@v4
+        with:
+          repository: mswhitby/computer-science-1
+          ref: 69082dfaad79db669b114c67a83a10cb49f595fd
+          path: computer-science-1
+          persist-credentials: false
+      - name: Checkout pinned public Exercism content
+        uses: actions/checkout@v4
+        with:
+          repository: exercism/python
+          ref: 479f11b44b02337b0413e805b948491c2179615a
+          path: exercism-python
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -59,6 +76,10 @@ jobs:
           }
           console.log('Verified 24 original CS1 Python challenge contracts.');
           NODE
+      - name: Generate and verify the separate optional pilot catalog
+        run: |
+          python3 computer-science-1/scripts/import-exercism-python.py exercism-python site/playground/integration/data/computer-science-1/external-practice.json
+          node playground/scripts/test-exercism-pilot.mjs site/playground/integration/data/computer-science-1 react exercism-python
       - name: Bundle canonical GET-only bridge
         working-directory: playground
         run: |
@@ -84,6 +105,11 @@ jobs:
           cp account-bridge.js site/playground/integration/account-bridge.js
           cp teacher-bridge.js site/playground/integration/teacher-bridge.js
           grep -q '/playground/integration/assets/' site/playground/integration/index.html
+      - name: Verify the exact staged integration before publication
+        working-directory: playground
+        run: |
+          npx playwright install --with-deps chromium
+          node scripts/smoke-exercism-pilot.mjs ../site/playground
       - name: Publish only integration subtree, preserving live production and preview
         working-directory: site
         run: |
@@ -91,7 +117,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add playground/integration/
           if ! git diff --cached --quiet; then
-            git commit -m 'Publish isolated CS1 React read-only integration test'
+            git commit -m 'Publish verified Exercism pilot to isolated CS1 integration'
             for attempt in 1 2 3; do
               git fetch origin main
               git rebase origin/main

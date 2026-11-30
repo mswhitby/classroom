@@ -56,7 +56,7 @@ jobs:
       - name: Publish only isolated CS1 content directory
         run: |
           mkdir -p site/playground/integration/data/computer-science-1
-          rsync -a --delete staged/computer-science-1/ site/playground/integration/data/computer-science-1/
+          rsync -a --delete --exclude='/external-practice.json' staged/computer-science-1/ site/playground/integration/data/computer-science-1/
           test -s site/playground/integration/data/computer-science-1/course.json
       - name: Commit isolated curriculum without touching application or production
         working-directory: site
