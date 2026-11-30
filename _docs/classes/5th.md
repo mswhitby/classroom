@@ -5,6 +5,13 @@ category: Classes
 order: 4
 ---
 
+# Week of Nov. 30
+
+## [CodeHS](https://codehs.com/) - Hour of Code: React Native Mobile Apps with CodeHS
+
+- Log in with Google 
+- Complete **Hour of Code: React Native Mobile Apps with CodeHS**
+
 # Week of Nov.4
 
 [Mobile App Playground](https://www.mswhitby.com/playground/#/course/mobile-app-dev)

@@ -9,22 +9,20 @@ order: 2
 
 ## [CodeHS](https://codehs.com/) - Html - Structuring Websites
 
-> - Log in with Google so that your work will be connected to Google Classroom
-> - If you do not login with Google, I will not be able to grade your work
+- Log in with Google so that your work will be connected to Google Classroom
+- Complete the following lessons in the **Html - Structuring Websites** unit:
 
-Complete the following lessons in the **Html - Structuring Websites** unit:
-
-- Introduction to HTML
-- Structure of an HTML Page
-- Formatting Text
-- Links
-- Images
-- Copyright
-- HTML Lists
-- HTML Tables
-- HTML Styling
-- HTML Colors
-- HTML - Structuring Websites Quiz
+    - Introduction to HTML
+    - Structure of an HTML Page
+    - Formatting Text
+    - Links
+    - Images
+    - Copyright
+    - HTML Lists
+    - HTML Tables
+    - HTML Styling
+    - HTML Colors
+    - HTML - Structuring Websites Quiz
 
 
 # Week of Oct. 26
