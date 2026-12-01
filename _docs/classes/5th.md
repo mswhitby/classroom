@@ -11,6 +11,7 @@ order: 4
 
 - Log in with Google 
 - Complete **Hour of Code: React Native Mobile Apps with CodeHS**
+- **Viewing your app**: You use [Expo Snack](https://snack.expo.dev/) to preview your app.
 
 # Week of Nov.4
 
