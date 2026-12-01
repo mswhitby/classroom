@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "pilot-signal-relay-v1",
+  "starter": "namespace SignalRelayAgent;\n\ninternal static class Bot\n{\n    // Return exactly LEFT, HOLD, or RIGHT. Lanes are numbered 0, 1, and 2.\n    // Your mission is to collect at least four signals without hitting a jammer.\n    // TODO: Replace the placeholder with your own decision-making logic.\n    public static string ChooseMove(int lane, int beacon, int jammer, int collected, int roundsLeft)\n    {\n        return \"HOLD\";\n    }\n}\n",
+  "replays": [
+    {
+      "id": "winning",
+      "agent": "Trusted C# fixture",
+      "score": 1,
+      "gates": [
+        {
+          "beacon": 1,
+          "jammer": 2
+        },
+        {
+          "beacon": 0,
+          "jammer": 2
+        },
+        {
+          "beacon": 1,
+          "jammer": 0
+        },
+        {
+          "beacon": 2,
+          "jammer": 0
+        },
+        {
+          "beacon": 1,
+          "jammer": 2
+        },
+        {
+          "beacon": 0,
+          "jammer": 2
+        }
+      ],
+      "frames": [
+        {
+          "turn": 0,
+          "lane": 1,
+          "collected": 0,
+          "move": null
+        },
+        {
+          "turn": 1,
+          "lane": 1,
+          "collected": 1,
+          "move": "HOLD"
+        },
+        {
+          "turn": 2,
+          "lane": 0,
+          "collected": 2,
+          "move": "LEFT"
+        },
+        {
+          "turn": 3,
+          "lane": 1,
+          "collected": 3,
+          "move": "RIGHT"
+        },
+        {
+          "turn": 4,
+          "lane": 2,
+          "collected": 4,
+          "move": "RIGHT"
+        },
+        {
+          "turn": 5,
+          "lane": 1,
+          "collected": 5,
+          "move": "LEFT"
+        },
+        {
+          "turn": 6,
+          "lane": 0,
+          "collected": 6,
+          "move": "LEFT"
+        }
+      ]
+    },
+    {
+      "id": "unsuccessful",
+      "agent": "Trusted C# fixture",
+      "score": 0,
+      "gates": [
+        {
+          "beacon": 0,
+          "jammer": 2
+        },
+        {
+          "beacon": 2,
+          "jammer": 1
+        },
+        {
+          "beacon": 2,
+          "jammer": 1
+        },
+        {
+          "beacon": 2,
+          "jammer": 1
+        },
+        {
+          "beacon": 2,
+          "jammer": 1
+        },
+        {
+          "beacon": 2,
+          "jammer": 1
+        }
+      ],
+      "frames": [
+        {
+          "turn": 0,
+          "lane": 1,
+          "collected": 0,
+          "move": null
+        },
+        {
+          "turn": 1,
+          "lane": 0,
+          "collected": 1,
+          "move": "LEFT"
+        },
+        {
+          "turn": 2,
+          "lane": 0,
+          "collected": 1,
+          "move": "HOLD"
+        },
+        {
+          "turn": 3,
+          "lane": 0,
+          "collected": 1,
+          "move": "HOLD"
+        },
+        {
+          "turn": 4,
+          "lane": 0,
+          "collected": 1,
+          "move": "HOLD"
+        },
+        {
+          "turn": 5,
+          "lane": 0,
+          "collected": 1,
+          "move": "HOLD"
+        },
+        {
+          "turn": 6,
+          "lane": 0,
+          "collected": 1,
+          "move": "HOLD"
+        }
+      ]
+    }
+  ]
+}
