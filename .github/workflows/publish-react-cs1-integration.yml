@@ -24,14 +24,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground-react
-          ref: 60ac34a4fbf8f2d3da29e2c27b7cddb2ee17e9ca
+          ref: cd1ba8d0d5e02ae86e39b8ee93caed8f952bc56e
           path: react
           persist-credentials: false
       - name: Checkout verified canonical read-only account bridge and replay source
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground
-          ref: 589a0871ac9d4055e4f0491aab482fa9c8a6ac83
+          ref: f1a44263914401ec3ea9d690a2d619f8a64e36a1
           path: playground
           persist-credentials: false
       - name: Checkout reviewed CS1 pilot importer
@@ -77,7 +77,7 @@ jobs:
       - name: Test the React read-only integration interface
         working-directory: react
         run: |
-          npm install --no-audit --no-fund
+          npm ci --no-audit --no-fund
           npm test
       - name: Verify canonical CS1 Python challenge catalog before staging
         run: |
