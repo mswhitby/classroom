@@ -24,14 +24,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground-react
-          ref: 76cade9bf72a81f03440e9e72fb903809da6138e
+          ref: 60ac34a4fbf8f2d3da29e2c27b7cddb2ee17e9ca
           path: react
           persist-credentials: false
       - name: Checkout verified canonical read-only account bridge and replay source
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground
-          ref: 341ea6a7d5b769420e984450ddbb3153199eb1eb
+          ref: 589a0871ac9d4055e4f0491aab482fa9c8a6ac83
           path: playground
           persist-credentials: false
       - name: Checkout reviewed CS1 pilot importer
@@ -141,7 +141,7 @@ jobs:
             git diff --cached --name-only | while IFS= read -r path; do
               case "$path" in playground/integration/*) ;; *) echo "Unexpected staged path: $path"; exit 1;; esac
             done
-            git commit -m 'Publish verified Solve-Learn refinements and central content licenses to isolated integration'
+            git commit -m 'Publish verified reversible editor folding to isolated integration'
             for attempt in 1 2 3; do
               git fetch origin main
               git rebase origin/main
