@@ -24,21 +24,21 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground-react
-          ref: 77dac2ce467a26ae8da3d03318628b92252a36d8
+          ref: 76cade9bf72a81f03440e9e72fb903809da6138e
           path: react
           persist-credentials: false
       - name: Checkout verified canonical read-only account bridge and replay source
         uses: actions/checkout@v4
         with:
           repository: mswhitby/playground
-          ref: 06708df229cb2adb4b67ddf48f9a4a41e77a08ef
+          ref: 341ea6a7d5b769420e984450ddbb3153199eb1eb
           path: playground
           persist-credentials: false
       - name: Checkout reviewed CS1 pilot importer
         uses: actions/checkout@v4
         with:
           repository: mswhitby/computer-science-1
-          ref: 4fd8b754622af6df81c91af9f9bf6dc859905532
+          ref: 846973a1d66919d55f42971d00aa3d2a4ba40f9d
           path: computer-science-1
           persist-credentials: false
       - name: Checkout pinned public Exercism content
@@ -97,6 +97,7 @@ jobs:
       - name: Generate and verify the separate optional pilot catalog
         run: |
           python3 computer-science-1/scripts/import-exercism-python.py exercism-python site/playground/integration/data/computer-science-1/external-practice.json
+          node playground/scripts/package-content-licenses.mjs site/playground/integration/licenses.html site/playground/integration/data/computer-science-1/external-practice.json
           node playground/scripts/test-exercism-pilot.mjs site/playground/integration/data/computer-science-1 react exercism-python
       - name: Bundle canonical GET-only bridge
         working-directory: playground
@@ -140,7 +141,7 @@ jobs:
             git diff --cached --name-only | while IFS= read -r path; do
               case "$path" in playground/integration/*) ;; *) echo "Unexpected staged path: $path"; exit 1;; esac
             done
-            git commit -m 'Publish verified Exercism Solve-Learn and Signal Relay to isolated integration'
+            git commit -m 'Publish verified Solve-Learn refinements and central content licenses to isolated integration'
             for attempt in 1 2 3; do
               git fetch origin main
               git rebase origin/main
