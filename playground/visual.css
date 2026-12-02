@@ -720,3 +720,7 @@ body.pg-app #sidebar .class-menu { z-index:100;overflow-x:hidden }
 .pg-app .teacher-weekly-points .teacher-table-wrap {max-height:360px;overflow:auto}
 .pg-app .teacher-weekly-points .fine {font-size:12px;margin-top:12px}
 @media (max-width:600px){.pg-app .expanded-student-card{padding:12px}.pg-app .student-weekly-total{width:100%}.pg-app .teacher-weekly-heading label{width:100%}}
+
+/* Student weekly summary: two columns fit mobile without horizontal scrolling. */
+#grades-weekly table.data { min-width: 0; }
+#grades-weekly .table-wrap { margin-top: 14px; }
