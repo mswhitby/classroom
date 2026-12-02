@@ -125,6 +125,8 @@ jobs:
           cp account-bridge.js site/playground/integration/account-bridge.js
           cp teacher-bridge.js site/playground/integration/teacher-bridge.js
           grep -q '/playground/integration/assets/' site/playground/integration/index.html
+      # Keep the full gate: browser checks verify the source-derived previews,
+      # reversible folding, and all 36 starter documentation ranges.
       - name: Verify the exact staged integration before publication
         working-directory: playground
         run: |
