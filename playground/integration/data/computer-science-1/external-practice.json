@@ -15,7 +15,7 @@
       "mode": "function",
       "starter": "def hello():\n    return 'Goodbye, Mars!'\n",
       "starterFolds": [],
-      "solve": "Change `hello()` so that it returns the exact string `Hello, World!`. Use Check to test your result.",
+      "solve": "Change `hello()` (no parameters) so that it returns the exact string `Hello, World!`.",
       "cases": [
         {
           "call": "hello()",
@@ -74,7 +74,7 @@
           "end": 34
         }
       ],
-      "solve": "Help prepare a lasagna by defining a constant and three functions.\n\n1. Set `EXPECTED_BAKE_TIME` to 40 minutes.\n2. `bake_time_remaining(elapsed_bake_time)`: return how many minutes of baking remain.\n3. `preparation_time_in_minutes(number_of_layers)`: use 2 minutes per layer.\n4. `elapsed_time_in_minutes(number_of_layers, elapsed_bake_time)`: return the total preparation and baking time so far.\n5. Add a docstring to each function.",
+      "solve": "1. Set `EXPECTED_BAKE_TIME` to 40 minutes.\n2. `bake_time_remaining(elapsed_bake_time)`: return the minutes of baking still needed, given the time already in the oven.\n3. `preparation_time_in_minutes(number_of_layers)`: return the preparation time, using 2 minutes per layer.\n4. `elapsed_time_in_minutes(number_of_layers, elapsed_bake_time)`: return the total minutes spent preparing and baking so far.\n5. Add a docstring to each function.",
       "cases": [
         {
           "call": "bake_time_remaining(30)",
@@ -177,7 +177,7 @@
           "end": 156
         }
       ],
-      "solve": "Build a calculator for exchanging money. Complete the six starter functions.\n\n1. `exchange_money`: calculate foreign currency received at the exchange rate (domestic currency per foreign unit).\n2. `get_change`: return the unspent budget.\n3. `get_value_of_bills`: return the total value of the bills, excluding fractions.\n4. `get_number_of_bills`: return the number of whole bills available.\n5. `get_leftover_of_bills`: return the amount left after taking whole bills.\n6. `exchangeable_value`: adjust the rate for the percentage fee and return the maximum value in whole bills as an integer.",
+      "solve": "1. `exchange_money(budget, exchange_rate)`: return the foreign currency received for the starting budget; the exchange rate is domestic currency per unit of foreign currency.\n2. `get_change(budget, exchanging_value)`: return the budget left after exchanging the specified amount.\n3. `get_value_of_bills(denomination, number_of_bills)`: return the total value of the specified number of bills at that denomination, excluding fractions.\n4. `get_number_of_bills(amount, denomination)`: return the number of whole bills that fit within the amount.\n5. `get_leftover_of_bills(amount, denomination)`: return the amount left over after taking whole bills.\n6. `exchangeable_value(budget, exchange_rate, spread, denomination)`: increase the exchange rate by the percentage fee (`spread`), then return the maximum foreign currency value in whole bills as an integer.",
       "cases": [
         {
           "call": "exchange_money(127.5, 1.2)",
@@ -266,7 +266,7 @@
           "end": 57
         }
       ],
-      "solve": "Implement four game rules using Boolean values. Each function returns `True` or `False`.\n\n1. `eat_ghost`: the player has an active power pellet and touches a ghost.\n2. `score`: the player touches a pellet or a dot.\n3. `lose`: the player touches a ghost without an active power pellet.\n4. `win`: all dots have been eaten and the player has not lost.",
+      "solve": "Each parameter is a Boolean (`True` or `False`). Return a Boolean for each task.\n\n1. `eat_ghost(power_pellet_active, touching_ghost)`: return whether the player has an active power pellet and touches a ghost.\n2. `score(touching_power_pellet, touching_dot)`: return whether the player touches a power pellet or a dot.\n3. `lose(power_pellet_active, touching_ghost)`: return whether the player touches a ghost without an active power pellet.\n4. `win(has_eaten_all_dots, power_pellet_active, touching_ghost)`: return whether all dots have been eaten and the player has not lost.",
       "cases": [
         {
           "call": "eat_ghost(False, True)",
@@ -355,7 +355,7 @@
           "end": 65
         }
       ],
-      "solve": "Complete three functions for the fictional reactor-control exercise.\n\n1. `is_criticality_balanced`: return whether all three temperature, neutron and combined thresholds in Learn are met.\n2. `reactor_efficiency`: classify the percentage of theoretical maximum power as `green`, `orange`, `red`, or `black` using the bands in Learn.\n3. `fail_safe`: compare the combined reading with the threshold; return `LOW`, `NORMAL` (within 10%, inclusive), or `DANGER`.\n\nRefer to Learn for the exact cutoffs.",
+      "solve": "1. `is_criticality_balanced(temperature, neutrons_emitted)`: return whether the three criticality conditions are met. Temperature is in kelvin; neutrons are emitted per second. Use the exact cutoffs in Learn.\n2. `reactor_efficiency(voltage, current, theoretical_max_power)`: return the efficiency band (`green`, `orange`, `red`, or `black`) for the measured voltage and current relative to theoretical maximum power. See Learn for the bands.\n3. `fail_safe(temperature, neutrons_produced_per_second, threshold)`: return `LOW`, `NORMAL` (within 10%, inclusive), or `DANGER` by comparing the combined reading with the given threshold.",
       "cases": [
         {
           "call": "is_criticality_balanced(750, 600)",
@@ -461,7 +461,7 @@
           "end": 101
         }
       ],
-      "solve": "Complete the six card-scoring functions. Cards are strings; face cards are worth 10 and aces ordinarily start at 1.\n\n1. `value_of_card`: return a card's numerical value.\n2. `higher_card`: return the higher card, or both cards as a tuple in input order if tied.\n3. `value_of_ace`: choose 1 or 11 for a new ace without going over 21; use 1 if an ace is already present.\n4. `is_blackjack`: check for an ace and a ten-value card.\n5. `can_split_pairs`: check if the cards have equal value.\n6. `can_double_down`: check if the starting total is 9, 10, or 11.",
+      "solve": "Cards are strings. Face cards are worth 10 points; aces start at 1 point unless the task asks otherwise.\n\n1. `value_of_card(card)`: return the numerical value of the given card.\n2. `higher_card(card_one, card_two)`: return the higher-value card, or both cards as a tuple in input order if tied.\n3. `value_of_ace(card_one, card_two)`: choose 1 or 11 for an additional ace without going over 21; use 1 if an ace is already present.\n4. `is_blackjack(card_one, card_two)`: return whether the two cards are an ace and a ten-value card.\n5. `can_split_pairs(card_one, card_two)`: return whether the cards have equal value.\n6. `can_double_down(card_one, card_two)`: return whether the starting total is 9, 10, or 11.",
       "cases": [
         {
           "call": "value_of_card('K')",
@@ -572,7 +572,7 @@
           "end": 75
         }
       ],
-      "solve": "Complete the four vocabulary functions using string operations.\n\n1. `add_prefix_un`: add `un` to the beginning of a word.\n2. `make_word_groups`: apply the first list item as a prefix to the remaining words, returning the prefix and all prefixed words separated by ` :: `.\n3. `remove_suffix_ness`: remove `ness`, restoring a final `i` to `y` where required.\n4. `adjective_to_verb`: extract the word at the specified index from the sentence and add `en`.",
+      "solve": "1. `add_prefix_un(word)`: add `un` to the beginning of the given word.\n2. `make_word_groups(vocab_words)`: the first list item is the prefix. Apply it to all remaining words, returning the prefix and prefixed words separated by ` :: `.\n3. `remove_suffix_ness(word)`: remove the given word's `ness` suffix, restoring a final `i` to `y` where required.\n4. `adjective_to_verb(sentence, index)`: extract the word at the specified index in the sentence and add `en`.",
       "cases": [
         {
           "call": "add_prefix_un('happy')",
@@ -674,7 +674,7 @@
           "end": 94
         }
       ],
-      "solve": "Complete seven functions using lists of round numbers or card values.\n\n1. `get_rounds`: return the current round and next two rounds as a list.\n2. `concatenate_rounds`: combine the lists in order.\n3. `list_contains_round`: return whether a round is present.\n4. `card_average`: return the average value of the hand.\n5. `approx_average_is_average`: check whether either the first/last average or middle card equals the true average (hands have odd length).\n6. `average_even_is_average_odd`: compare the averages at even and odd indexes.\n7. `maybe_double_last`: double the last card if it is a Jack (11), then return the hand.",
+      "solve": "1. `get_rounds(number)`: return a list of the given round number and the next two rounds.\n2. `concatenate_rounds(rounds_1, rounds_2)`: combine the two lists in order.\n3. `list_contains_round(rounds, number)`: return whether the specified round number is in the list.\n4. `card_average(hand)`: return the average value of the list of cards.\n5. `approx_average_is_average(hand)`: return whether either the average of the first and last card or the middle card equals the true average. The hand has an odd number of cards.\n6. `average_even_is_average_odd(hand)`: return whether the average at even indexes equals the average at odd indexes.\n7. `maybe_double_last(hand)`: double the last card if it is a Jack (11), then return the hand.",
       "cases": [
         {
           "call": "get_rounds(27)",
