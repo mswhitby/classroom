@@ -14,6 +14,8 @@
       ],
       "mode": "function",
       "starter": "def hello():\n    return 'Goodbye, Mars!'\n",
+      "starterFolds": [],
+      "solve": "Change `hello()` so that it returns the exact string `Hello, World!`. Use Check to test your result.",
       "cases": [
         {
           "call": "hello()",
@@ -58,6 +60,21 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions used in preparing Guido's gorgeous lasagna.\n\nLearn about Guido, the creator of the Python language:\nhttps://en.wikipedia.org/wiki/Guido_van_Rossum\n\nThis is a module docstring, used to describe the functionality\nof a module and its functions and/or classes.\n\"\"\"\n\n\n#TODO (student): define your EXPECTED_BAKE_TIME (required) and PREPARATION_TIME (optional) constants below.\n\n\n#TODO (student): Remove 'pass' and complete the 'bake_time_remaining()' function below.\ndef bake_time_remaining():\n    \"\"\"Calculate the bake time remaining.\n\n    Parameters:\n        elapsed_bake_time (int): The baking time already elapsed.\n\n    Returns:\n        int: The remaining bake time (in minutes) derived from 'EXPECTED_BAKE_TIME'.\n\n    Function that takes the actual minutes the lasagna has been in the oven as\n    an argument and returns how many minutes the lasagna still needs to bake\n    based on the `EXPECTED_BAKE_TIME`.\n    \"\"\"\n\n    pass\n\n\n#TODO (student): Define the 'preparation_time_in_minutes()' function below.\n# To avoid the use of magic numbers (see: https://en.wikipedia.org/wiki/Magic_number_(programming)), you should define a PREPARATION_TIME constant.\n# You can do that on the line below the 'EXPECTED_BAKE_TIME' constant.\n# This will make it easier to do calculations, and make changes to your code.\n\n\n\n#TODO (student): define the 'elapsed_time_in_minutes()' function below.\n\n\n\n# TODO (student): Remember to go back and add docstrings to all your functions\n#  (you can copy and then alter the one from bake_time_remaining.)\n",
+      "starterFolds": [
+        {
+          "start": 0,
+          "end": 7
+        },
+        {
+          "start": 15,
+          "end": 26
+        },
+        {
+          "start": 32,
+          "end": 34
+        }
+      ],
+      "solve": "Help prepare a lasagna by defining a constant and three functions.\n\n1. Set `EXPECTED_BAKE_TIME` to 40 minutes.\n2. `bake_time_remaining(elapsed_bake_time)`: return how many minutes of baking remain.\n3. `preparation_time_in_minutes(number_of_layers)`: use 2 minutes per layer.\n4. `elapsed_time_in_minutes(number_of_layers, elapsed_bake_time)`: return the total preparation and baking time so far.\n5. Add a docstring to each function.",
       "cases": [
         {
           "call": "bake_time_remaining(30)",
@@ -130,6 +147,37 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions for calculating steps in exchanging currency.\n\nPython numbers documentation: https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex\n\nOverview of exchanging currency when travelling: https://www.compareremit.com/money-transfer-tips/guide-to-exchanging-currency-for-overseas-travel/\n\"\"\"\n\n\n\ndef exchange_money(budget, exchange_rate):\n    \"\"\"Calculate estimated value after exchange.\n\n    Parameters:\n        budget (float): The amount of money you are planning to exchange.\n        exchange_rate (float): The unit value of the foreign currency.\n\n    Returns:\n        float: The exchanged value of the foreign currency you can receive.\n\n    Examples:\n        >>> exchange_money(127.5, 1.2)\n        106.25\n\n        >>> exchange_money(200, 1.10)\n        181.82\n\n    This function calculates and returns the (estimated) value of the exchanged currency.\n\n    \"\"\"\n\n    pass\n\n\ndef get_change(budget, exchanging_value):\n    \"\"\"Calculate currency left after an exchange.\n\n    Parameters:\n        budget (float): The amount of money you own.\n        exchanging_value (float): The amount of your money you want to exchange now.\n\n    Returns:\n        float: The amount left of your starting currency after the exchange\n\n    Examples:\n        >>> get_change(127.5, 120.0)\n        7.5\n\n        >>> get_change(300.75, 150.25)\n        150.50\n\n    This function calculates and returns the amount of money left over from the budget\n    after an exchange.\n\n    \"\"\"\n\n    pass\n\n\ndef get_value_of_bills(denomination, number_of_bills):\n    \"\"\"Calculate the total value of currency at current denomination.\n\n    Parameters:\n        denomination (int): The value of a single unit (bill).\n        number_of_bills (int): The total number of units (bills).\n\n    Returns:\n        int: Calculated value of the units (bills).\n\n    Examples:\n        >>> get_value_of_bills(5, 128)\n        640\n\n        >>> get_value_of_bills(15.13, 16)\n        242\n\n    This function calculates and returns the total value of the bills (excluding fractional amounts).\n\n    \"\"\"\n\n    pass\n\n\ndef get_number_of_bills(amount, denomination):\n    \"\"\"Calculate the number of currency units (bills) within the amount.\n\n    Parameters:\n        amount (float): The total starting value.\n        denomination (int): The value of a single unit (bill).\n\n    Returns:\n        int: The number of units (bills) that can be obtained from the amount.\n\n    Examples:\n        >>> get_number_of_bills(127.5, 5)\n        25\n\n        >>> get_number_of_bills(35.16, 10)\n        3\n\n    This function calculates and returns the number pf currency units (bills) that can\n    be obtained from the given amount. Whole bills only - no fractional amounts.\n\n    \"\"\"\n\n    pass\n\n\ndef get_leftover_of_bills(amount, denomination):\n    \"\"\"Calculate leftover amount after exchanging into bills.\n\n    Parameters:\n        amount (float): The total starting value.\n        denomination (int): The value of a single unit (bill).\n\n    Returns:\n        float: The amount that is \"leftover\", given the current denomination.\n\n    Examples:\n        >>> get_leftover_of_bills(127.5, 20)\n        7.5\n\n        >>> get_leftover_of_bills(153.2, 10)\n        3.20\n\n    This function calculates and returns the leftover amount that cannot be\n    returned from starting amount, due to the currency denomination.\n\n    \"\"\"\n\n    pass\n\n\ndef exchangeable_value(budget, exchange_rate, spread, denomination):\n    \"\"\"Calculate the maximum value of the new currency.\n\n    Parameters:\n        budget (float): The amount of your money you are planning to exchange.\n        exchange_rate (float): The unit value of the foreign currency.\n        spread (int): The percentage that is taken as an exchange fee.\n        denomination (int) The value of a single unit (bill).\n\n    Returns:\n        int: The maximum value you can get in the new currency.\n\n    Examples:\n        >>> exchangeable_value(127.25, 1.20, 10, 20)\n        80\n\n        >>> exchangeable_value(127.25, 1.20, 10, 5)\n        95\n\n    Note:\n        The currency denomination is a whole number and cannot be sub-divided.\n\n    This function calculates and returns the maximum value of the new currency after\n    determining the exchange rate plus the spread.\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 0,
+          "end": 5
+        },
+        {
+          "start": 10,
+          "end": 28
+        },
+        {
+          "start": 34,
+          "end": 53
+        },
+        {
+          "start": 59,
+          "end": 77
+        },
+        {
+          "start": 83,
+          "end": 102
+        },
+        {
+          "start": 108,
+          "end": 127
+        },
+        {
+          "start": 133,
+          "end": 156
+        }
+      ],
+      "solve": "Build a calculator for exchanging money. Complete the six starter functions.\n\n1. `exchange_money`: calculate foreign currency received at the exchange rate (domestic currency per foreign unit).\n2. `get_change`: return the unspent budget.\n3. `get_value_of_bills`: return the total value of the bills, excluding fractions.\n4. `get_number_of_bills`: return the number of whole bills available.\n5. `get_leftover_of_bills`: return the amount left after taking whole bills.\n6. `exchangeable_value`: adjust the rate for the percentage fee and return the maximum value in whole bills as an integer.",
       "cases": [
         {
           "call": "exchange_money(127.5, 1.2)",
@@ -200,6 +248,25 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions for implementing the rules of the classic arcade game Pac-Man.\"\"\"\n\n\ndef eat_ghost(power_pellet_active, touching_ghost):\n    \"\"\"Verify that Pac-Man can eat a ghost if he is empowered by a power pellet.\n\n    Parameters:\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Can a ghost be eaten?\n\n    \"\"\"\n\n    pass\n\n\ndef score(touching_power_pellet, touching_dot):\n    \"\"\"Verify that Pac-Man has scored when a power pellet or dot has been eaten.\n\n    Parameters:\n        touching_power_pellet (bool): Is the player touching a power pellet?\n        touching_dot (bool): Is the player touching a dot?\n\n    Returns:\n        bool: Has the player scored or not?\n\n    \"\"\"\n\n    pass\n\n\ndef lose(power_pellet_active, touching_ghost):\n    \"\"\"Trigger the game loop to end (GAME OVER) when Pac-Man touches a ghost without his power pellet.\n\n    Parameters:\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Has the player lost the game?\n    \"\"\"\n\n    pass\n\n\ndef win(has_eaten_all_dots, power_pellet_active, touching_ghost):\n    \"\"\"Trigger the victory event when all dots have been eaten.\n\n    Parameters:\n        has_eaten_all_dots (bool): Has the player \"eaten\" all the dots?\n        power_pellet_active (bool): Does the player have an active power pellet?\n        touching_ghost (bool): Is the player touching a ghost?\n\n    Returns:\n        bool: Has the player won the game?\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 4,
+          "end": 13
+        },
+        {
+          "start": 19,
+          "end": 28
+        },
+        {
+          "start": 34,
+          "end": 42
+        },
+        {
+          "start": 48,
+          "end": 57
+        }
+      ],
+      "solve": "Implement four game rules using Boolean values. Each function returns `True` or `False`.\n\n1. `eat_ghost`: the player has an active power pellet and touches a ghost.\n2. `score`: the player touches a pellet or a dot.\n3. `lose`: the player touches a ghost without an active power pellet.\n4. `win`: all dots have been eaten and the player has not lost.",
       "cases": [
         {
           "call": "eat_ghost(False, True)",
@@ -274,6 +341,21 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions to prevent a nuclear meltdown.\"\"\"\n\n\ndef is_criticality_balanced(temperature, neutrons_emitted):\n    \"\"\"Verify criticality is balanced.\n\n    Parameters:\n        temperature (int or float): The temperature value in kelvin.\n        neutrons_emitted (int or float): The number of neutrons emitted per second.\n\n    Returns:\n        bool: Is criticality balanced?\n\n    Note:\n        A reactor is said to be balanced in criticality if it satisfies the following conditions:\n            - The temperature is less than 800 K.\n            - The number of neutrons emitted per second is greater than 500.\n            - The product of temperature and neutrons emitted per second is less than 500000.\n\n    \"\"\"\n\n    pass\n\n\ndef reactor_efficiency(voltage, current, theoretical_max_power):\n    \"\"\"Assess reactor efficiency zone.\n\n    Parameters:\n        voltage (int or float): Voltage value.\n        current (int or float): Current value.\n        theoretical_max_power (int or float): The power level that corresponds to a 100% efficiency.\n\n    Returns:\n        str: One of ('green', 'orange', 'red', or 'black').\n\n    Note:\n        Efficiency can be grouped into 4 bands:\n            1. green -> efficiency of 80% or more,\n            2. orange -> efficiency of less than 80% but at least 60%,\n            3. red -> efficiency below 60%, but still 30% or more,\n            4. black ->  less than 30% efficient.\n\n        The percentage value is calculated as\n        (generated power/ theoretical max power)*100\n        where generated power = voltage * current\n    \"\"\"\n\n    pass\n\n\ndef fail_safe(temperature, neutrons_produced_per_second, threshold):\n    \"\"\"Assess and return status code for the reactor.\n\n    Parameters:\n        temperature (int or float): The value of the temperature in kelvin.\n        neutrons_produced_per_second (int or float): The neutron flux.\n        threshold (int or float): The threshold for the category.\n\n    Returns:\n        str: One of ('LOW', 'NORMAL', 'DANGER').\n\n    Note:\n        1. 'LOW' -> `temperature * neutrons per second` < 90% of `threshold`\n        2. 'NORMAL' -> `temperature * neutrons per second` +/- 10% of `threshold`\n        3. 'DANGER' -> `temperature * neutrons per second` is not in the above-stated ranges\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 4,
+          "end": 19
+        },
+        {
+          "start": 25,
+          "end": 45
+        },
+        {
+          "start": 51,
+          "end": 65
+        }
+      ],
+      "solve": "Complete three functions for the fictional reactor-control exercise.\n\n1. `is_criticality_balanced`: return whether all three temperature, neutron and combined thresholds in Learn are met.\n2. `reactor_efficiency`: classify the percentage of theoretical maximum power as `green`, `orange`, `red`, or `black` using the bands in Learn.\n3. `fail_safe`: compare the combined reading with the threshold; return `LOW`, `NORMAL` (within 10%, inclusive), or `DANGER`.\n\nRefer to Learn for the exact cutoffs.",
       "cases": [
         {
           "call": "is_criticality_balanced(750, 600)",
@@ -349,6 +431,37 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions to help play and score a game of blackjack.\n\nHow to play blackjack:    https://bicyclecards.com/how-to-play/blackjack/\n\"Standard\" playing cards: https://en.wikipedia.org/wiki/Standard_52-card_deck\n\"\"\"\n\n\ndef value_of_card(card):\n    \"\"\"Determine the scoring value of a card.\n\n    Parameters:\n        card (str): The given card.\n\n    Returns:\n        int: The value of a given card.  See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 1\n        3.  '2' - '10' = numerical value.\n    \"\"\"\n\n    pass\n\n\ndef higher_card(card_one, card_two):\n    \"\"\"Determine which card has a higher value in the hand.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 1\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        str or tuple: The resulting tuple contains both cards if they are of equal value.\n    \"\"\"\n\n    pass\n\n\ndef value_of_ace(card_one, card_two):\n    \"\"\"Calculate the most advantageous value for an upcoming ace card.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 11 (if already in hand)\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        int: Either 1 or 11, which is the value of the upcoming ace card.\n    \"\"\"\n\n    pass\n\n\ndef is_blackjack(card_one, card_two):\n    \"\"\"Determine if the hand is a 'natural' or 'blackjack'.\n\n    Parameters:\n        card_one (str): First card dealt in the hand.  See below for values.\n        card_two (str): Second card dealt in the hand. See below for values.\n\n        1.  'J', 'Q', or 'K' (otherwise known as \"face cards\") = 10\n        2.  'A' (ace card) = 11 (if already in hand)\n        3.  '2' - '10' = numerical value.\n\n    Returns:\n        bool: Is the hand is a blackjack (two cards worth 21).\n    \"\"\"\n\n    pass\n\n\ndef can_split_pairs(card_one, card_two):\n    \"\"\"Determine if a player can split their hand into two hands.\n\n    Parameters:\n        card_one (str): First card in the hand.\n        card_two (str): Second card in the hand.\n\n   Returns:\n        bool: Can the hand be split into two pairs? (i.e. cards are of the same value).\n    \"\"\"\n\n    pass\n\n\ndef can_double_down(card_one, card_two):\n    \"\"\"Determine if a blackjack player can place a double down bet.\n\n    Parameters:\n        card_one (str): First card in the hand.\n        card_two (str): Second card in the hand.\n\n    Returns:\n        bool: Can the hand can be doubled down? (i.e. totals 9, 10 or 11 points).\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 0,
+          "end": 4
+        },
+        {
+          "start": 8,
+          "end": 19
+        },
+        {
+          "start": 25,
+          "end": 37
+        },
+        {
+          "start": 43,
+          "end": 55
+        },
+        {
+          "start": 61,
+          "end": 73
+        },
+        {
+          "start": 79,
+          "end": 87
+        },
+        {
+          "start": 93,
+          "end": 101
+        }
+      ],
+      "solve": "Complete the six card-scoring functions. Cards are strings; face cards are worth 10 and aces ordinarily start at 1.\n\n1. `value_of_card`: return a card's numerical value.\n2. `higher_card`: return the higher card, or both cards as a tuple in input order if tied.\n3. `value_of_ace`: choose 1 or 11 for a new ace without going over 21; use 1 if an ace is already present.\n4. `is_blackjack`: check for an ace and a ten-value card.\n5. `can_split_pairs`: check if the cards have equal value.\n6. `can_double_down`: check if the starting total is 9, 10, or 11.",
       "cases": [
         {
           "call": "value_of_card('K')",
@@ -441,6 +554,25 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions for creating, transforming, and adding prefixes to strings.\"\"\"\n\n\ndef add_prefix_un(word):\n    \"\"\"Take the given word and add the 'un' prefix.\n\n    Parameters:\n        word (str): The root word.\n\n    Returns:\n        str: Root word prepended with 'un'.\n    \"\"\"\n\n    pass\n\n\ndef make_word_groups(vocab_words):\n    \"\"\"Transform a list containing a prefix and words.\n\n    Parameters:\n        vocab_words (list[str]): Vocabulary words with prefix at first index.\n\n    Returns:\n        str: Prefix followed by vocabulary words with prefix applied.\n\n    This function takes a `vocab_words` list of strings and returns a string\n    with the prefix and the words with prefix applied, separated by ' :: '.\n\n    Examples:\n        >>> list('en', 'close', 'joy', 'lighten')\n        'en :: enclose :: enjoy :: enlighten'.\n\n    \"\"\"\n\n    pass\n\n\ndef remove_suffix_ness(word):\n    \"\"\"Remove the suffix from the word while keeping spelling in mind.\n\n    Parameters:\n        word (str): Word to remove suffix from.\n\n    Returns:\n        str: Word with suffix removed & spelling adjusted.\n\n    Examples:\n        >>> remove_suffix_ness('heaviness')\n        'heavy'\n\n        >>> remove_suffix_ness('sadness')\n        'sad'\n\n    \"\"\"\n\n    pass\n\n\ndef adjective_to_verb(sentence, index):\n    \"\"\"Change the adjective within the sentence to a verb.\n\n    Parameters:\n        sentence (str): The word used in a sentence as an adjective.\n        index (int): Index of the adjective to remove and transform.\n\n    Returns:\n        str: The extracted adjective in verb form.\n\n    Examples:\n        >>> adjective_to_verb('It got dark as the sun set.', 2)\n        'darken'\n\n        >>> adjective_to_verb('The ink stains her fingers black.', -1)\n        'blacken'\n\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 4,
+          "end": 11
+        },
+        {
+          "start": 17,
+          "end": 32
+        },
+        {
+          "start": 38,
+          "end": 53
+        },
+        {
+          "start": 59,
+          "end": 75
+        }
+      ],
+      "solve": "Complete the four vocabulary functions using string operations.\n\n1. `add_prefix_un`: add `un` to the beginning of a word.\n2. `make_word_groups`: apply the first list item as a prefix to the remaining words, returning the prefix and all prefixed words separated by ` :: `.\n3. `remove_suffix_ness`: remove `ness`, restoring a final `i` to `y` where required.\n4. `adjective_to_verb`: extract the word at the specified index from the sentence and add `en`.",
       "cases": [
         {
           "call": "add_prefix_un('happy')",
@@ -508,6 +640,41 @@
       ],
       "mode": "function",
       "starter": "\"\"\"Functions for tracking poker hands and assorted card tasks.\n\nPython list documentation: https://docs.python.org/3/tutorial/datastructures.html\n\"\"\"\n\n\ndef get_rounds(number):\n    \"\"\"Create a list containing the current and next two round numbers.\n\n    Parameters:\n        number (int): The current round number.\n\n    Returns:\n        list: The current round number and the two that follow.\n    \"\"\"\n\n    pass\n\n\ndef concatenate_rounds(rounds_1, rounds_2):\n    \"\"\"Concatenate two lists of round numbers.\n\n    Parameters:\n        rounds_1 (list): The first rounds played.\n        rounds_2 (list): The second group of rounds played.\n\n    Returns:\n        list:  All rounds played.\n    \"\"\"\n\n    pass\n\n\ndef list_contains_round(rounds, number):\n    \"\"\"Check if the list of rounds contains the specified number.\n\n    Parameters:\n        rounds (list): The rounds played.\n        number (int): The round number.\n\n    Returns:\n        bool: Was the round played?\n    \"\"\"\n\n    pass\n\n\ndef card_average(hand):\n    \"\"\"Calculate and returns the average card value from the list.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        float: The average value of the cards in the hand.\n    \"\"\"\n\n    pass\n\n\ndef approx_average_is_average(hand):\n    \"\"\"Return if the (average of first and last card values) OR ('middle' card) == calculated average.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        bool: Does one of the approximate averages equal the `true average`?\n    \"\"\"\n\n    pass\n\n\ndef average_even_is_average_odd(hand):\n    \"\"\"Return if the (average of even indexed card values) == (average of odd indexed card values).\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        bool: Are the even and odd averages equal?\n    \"\"\"\n\n    pass\n\n\ndef maybe_double_last(hand):\n    \"\"\"Multiply a Jack card value in the last index position by 2.\n\n    Parameters:\n        hand (list): The cards in the hand.\n\n    Returns:\n        list: The hand with Jacks (if present) value doubled.\n    \"\"\"\n\n    pass\n",
+      "starterFolds": [
+        {
+          "start": 0,
+          "end": 3
+        },
+        {
+          "start": 7,
+          "end": 14
+        },
+        {
+          "start": 20,
+          "end": 28
+        },
+        {
+          "start": 34,
+          "end": 42
+        },
+        {
+          "start": 48,
+          "end": 55
+        },
+        {
+          "start": 61,
+          "end": 68
+        },
+        {
+          "start": 74,
+          "end": 81
+        },
+        {
+          "start": 87,
+          "end": 94
+        }
+      ],
+      "solve": "Complete seven functions using lists of round numbers or card values.\n\n1. `get_rounds`: return the current round and next two rounds as a list.\n2. `concatenate_rounds`: combine the lists in order.\n3. `list_contains_round`: return whether a round is present.\n4. `card_average`: return the average value of the hand.\n5. `approx_average_is_average`: check whether either the first/last average or middle card equals the true average (hands have odd length).\n6. `average_even_is_average_odd`: compare the averages at even and odd indexes.\n7. `maybe_double_last`: double the last card if it is a Jack (11), then return the hand.",
       "cases": [
         {
           "call": "get_rounds(27)",
