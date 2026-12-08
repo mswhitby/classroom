@@ -5,11 +5,39 @@ category: Classes
 order: 2
 ---
 
+# Week of Dec. 7
+
+## [CodeHS](https://codehs.com/): CSS - Styling Websites
+
+- Log in with Google
+- Complete the following lessons in the **CSS - Styling Websites** unit:
+
+    - Introduction to CSS
+    - CSS Select by Tag
+    - CSS Select by Class
+    - CSS Select by ID
+    - The Cascade
+    - CSS - Styling Websites Quiz
+
+## [CodeHS](https://codehs.com/): Advanced HTML and CSS
+
+- Log in with Google
+- Complete the following lessons in the **Advanced HTML and CSS** unit:
+
+    - Getting Started - Advanced HTML and CSS
+    - Multi-file Websites
+    - Embedding iframes
+    - Divs
+    - Spans
+    - Semantic Tags
+
+----
+
 # Week of Nov. 30
 
-## [CodeHS](https://codehs.com/) - Html - Structuring Websites
+## [CodeHS](https://codehs.com/): Html - Structuring Websites
 
-- Log in with Google so that your work will be connected to Google Classroom
+- Log in with Google
 - Complete the following lessons in the **Html - Structuring Websites** unit:
 
     - Introduction to HTML
@@ -24,6 +52,7 @@ order: 2
     - HTML Colors
     - HTML - Structuring Websites Quiz
 
+----
 
 # Week of Oct. 26
 
@@ -33,6 +62,8 @@ order: 2
 - Complete the four lessons in Web Foundations and the Club Connect Project
 - Write a list of improvements that can be made to the platform or features that could be added.
 The list should have five items. Turn your list in on paper. 
+
+----
 
 # Week of Oct. 13
 
