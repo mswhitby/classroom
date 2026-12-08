@@ -5,6 +5,24 @@ category: Classes
 order: 4
 ---
 
+# Week of Dec. 7
+## [CodeHS](https://codehs.com/) - Intro to AI
+
+- Log in with Google
+- Complete the following lessons in the **Intro to AI** unit:
+
+    - How to Use AI Tools Safely
+    - Human & Artificial Intelligence
+    - Generative vs. Predictive AI
+    - Large Language Models
+    - Prompt Engineering
+    - Prompt Practice & Refinement
+    - Who Builds AI?
+    -  Intro to AI Unit Quiz
+
+----
+
+
 # Week of Nov. 30
 
 ## [CodeHS](https://codehs.com/) - Hour of Code: React Native Mobile Apps with CodeHS
@@ -12,6 +30,8 @@ order: 4
 - Log in with Google 
 - Complete **Hour of Code: React Native Mobile Apps with CodeHS**
 - **Viewing your app**: You use [Expo Snack](https://snack.expo.dev/) to preview your app.
+
+----
 
 # Week of Nov.4
 
@@ -22,12 +42,15 @@ order: 4
 - Write a list of improvements that can be made to the platform or features that could be added.
 The list should have five items. Turn your list in on paper. 
 
+----
+
 # Week of Oct. 26
 
 [Mobile App Playground](https://www.mswhitby.com/playground/#/course/mobile-app-dev)
 - Class Code: 0D11649772
 - Sign in with GitHub to submit work
 
+----
 # Week of Oct. 13
 
 ## Usernames Form
