@@ -5,6 +5,14 @@ category: Classes
 order: 4
 ---
 
+# Week of Dec. 14
+## [CodeHS](https://codehs.com/) -  Project: AI in My Life
+
+- Log in with Google
+- Complete the following lessons in the **Project: AI in My Life** unit:
+
+----
+
 # Week of Dec. 7
 ## [CodeHS](https://codehs.com/) - Intro to AI
 
@@ -18,7 +26,7 @@ order: 4
     - Prompt Engineering
     - Prompt Practice & Refinement
     - Who Builds AI?
-    -  Intro to AI Unit Quiz
+    - Intro to AI Unit Quiz
 
 ----
 

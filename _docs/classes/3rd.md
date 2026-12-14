@@ -5,6 +5,22 @@ category: Classes
 order: 2
 ---
 
+# Week of Dec. 14
+
+## [CodeHS](https://codehs.com/): Advanced HTML and CSS
+
+- Log in with Google
+- Complete the following lessons in the **Advanced HTML and CSS** unit:
+
+    - Combining CSS Selectors
+    - The Don't Repeat Yourself Principle
+    - Special Selectors
+    - Visibility
+    - Reading Documentation
+    - Using the Inspector
+
+----
+
 # Week of Dec. 7
 
 ## [CodeHS](https://codehs.com/): CSS - Styling Websites
