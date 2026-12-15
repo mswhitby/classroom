@@ -6,10 +6,16 @@ order: 4
 ---
 
 # Week of Dec. 14
+
+## Semester Exam
+- Please return your exam by Wednesday, Dec. 16
+- If you are caught using AI, you will receive a 0 for your exam grade.
+- You can submit your exam early. I will grade it and allow you to correct any incorrect answers. 
+
 ## [CodeHS](https://codehs.com/) -  Project: AI in My Life
 
 - Log in with Google
-- Complete the following lessons in the **Project: AI in My Life** unit:
+- Complete the **Project: AI in My Life** unit.
 
 ----
 

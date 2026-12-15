@@ -7,6 +7,11 @@ order: 2
 
 # Week of Dec. 14
 
+## Semester Exam
+- Please return your exam by Wednesday, Dec. 16
+- If you are caught using AI, you will receive a 0 for your exam grade.
+- You can submit your exam early. I will grade it and allow you to correct any incorrect answers. 
+
 ## [CodeHS](https://codehs.com/): Advanced HTML and CSS
 
 - Log in with Google

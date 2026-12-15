@@ -5,6 +5,13 @@ category: Classes
 order: 5
 ---
 
+# Week of Dec. 14
+
+## Semester Exam
+- Please return your exam by Wednesday, Dec. 16
+- If you are caught using AI, you will receive a 0 for your exam grade.
+- You can submit your exam early. I will grade it and allow you to correct any incorrect answers. 
+
 # Week of Oct. 26
 
 [Game Programming Playground](https://www.mswhitby.com/playground/#/course/game-programming)

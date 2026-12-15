@@ -23,6 +23,13 @@ Choose from 24 problems worth up to **255 points**. You can filter by topic or d
 
 ---- -->
 
+# Week of Dec. 14
+
+## Semester Exam
+- Please return your exam by Wednesday, Dec. 16
+- If you are caught using AI, you will receive a 0 for your exam grade.
+- You can submit your exam early. I will grade it and allow you to correct any incorrect answers. 
+
 # Week of Nov. 4
 
 [Python Playground](https://www.mswhitby.com/computer-science-1/)
